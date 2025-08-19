@@ -1,0 +1,7391 @@
+$  INTRO TO PROGRAMMING  $
+
+! CẢNH BÁO !: Bỏ qua hết khi thấy    &nbsp;   vì đó là LỖI không phải nội dung
+
+&nbsp;- Nhiều ý tưởng trong lập trình máy tính là điểm chung của hầu hết các ngôn ngữ lập trình. Những ý tưởng hoặc khái niệm này được giải thích theo từng khái niệm một, theo cách dễ hiểu.
+
+
+
++) Dành cho ai? (Who is This For?)
+
+\- Những trang này dành cho bất kỳ ai muốn có lời giải thích rõ ràng về một hoặc nhiều khái niệm lập trình. Cho dù bạn là người mới bắt đầu hay là người cần xem lại khái niệm lập trình, những trang này sẽ giúp bạn hiểu cách mã hoạt động ở cấp độ cơ bản. Khi xem qua các ví dụ mã, bạn có thể tự mình thấy rằng các khái niệm đều giống nhau trong mọi ngôn ngữ lập trình, chỉ khác một chút về cách viết.
+
+
+
+\*\*\* What is Programing ? \*\*\*
+
+\- Lập trình là cho máy tính biết phải làm gì.
+
+\- Giỏi lập trình nghĩa là bạn có thể điều khiển máy tính làm theo những gì bạn muốn.
+
+
+
++) Get started with Programming
+
+\- Để thành thạo lập trình, trước tiên bạn cần phải học những khái niệm cốt lõi.
+
+\- Bất kể ngôn ngữ lập trình nào, nhiều khái niệm được sử dụng vẫn giống nhau.
+
+
+
++) 5 khái niệm cốt lõi đầu tiên bạn cần học là:
+
+1\.  Biến số (Variables)
+
+2\.  Câu lệnh if (If statements) 
+
+3\.  Mảng (Arrays)
+
+4\.  Vòng lặp (Loops)
+
+5\.  Chức năng (Functions)
+
+(Bạn nên học các khái niệm này theo thứ tự trên)
+
+\- Để hiểu đầy đủ các khái niệm này, bạn cũng cần có hiểu biết cơ bản về kiểu dữ liệu, logic, boolean và toán tử.
+
+=> Sau khi đã học những khái niệm cốt lõi này, bạn có thể chuyển sang những khái niệm nâng cao hơn.
+
+
+
++) Programming Languages
+
+\- Ngôn ngữ lập trình là cách chúng ta viết mã, những từ khóa chúng ta sử dụng để cho máy tính biết phải làm gì.
+
+\- Mỗi ngôn ngữ lập trình được sử dụng cho những mục đích khác nhau, ví dụ nhuw JavaScript phù hợp cho phát triển web, Python phù hợp cho AI và C/C++ phù hợp cho lập trình vi điều khiển.
+
+\- Mỗi ngôn ngữ lập trình sẽ hơi khác, và đó được gọi là cú pháp(Syntax) của ngôn ngữ lập trình.
+
+
+
++) Hãy xem cách vòng lặp for đếm ngược từ 10 được viết bằng Python, JavaScript, Java và C++:
+
+&nbsp;    # Đối với Python:
+
+for i in range(10, 0, -1):
+
+&nbsp;  print(i)
+
+print("Happy New Year!")
+
+kết quả:  
+
+10 
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+Happy New Year!
+
+
+
+&nbsp;      #Đối với JavaScript:
+
+for (let i = 10; i > 0; i--) {
+
+&nbsp;  console.log(i);
+
+}
+
+&nbsp;  console.log("Happy New Year!")
+
+kết quả:  
+
+10 
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+Happy New Year!
+
+
+
+&nbsp;         #Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args)         #args viết tắt của arguments (đối số)
+
+{
+
+&nbsp;    for(int i = 10; i>0; i--) {
+
+&nbsp;         System.out.println(i);
+
+&nbsp;    }
+
+&nbsp;    System.out.println("Happy my Birthday!!");
+
+&nbsp; }
+
+}
+
+kết quả:
+
+10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+Happy my Birthday!!
+
+&nbsp;
+
+&nbsp;               #Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  for (int i = 10; i>0; i--) {
+
+&nbsp;     cout << to\_string(i) + "\\n";
+
+&nbsp;  }
+
+&nbsp;  cout << "Happy Lunar New Year!";
+
+&nbsp;  return 0;
+
+}
+
+kết quả:
+
+10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+Happy Lunar New Year!
+
+
+
+\*\*\* Variables in Programming(Biến trong lập trình) \*\*\*
+
+\- Biến là một trong những khái niệm cơ bản và thiết yếu nhất trong lập trình, được sử dụng để lưu trữ giá trị.
+
+\- Mỗi biến có tên và bạn có thể lưu trữ thứ gì trong đó. 
+
+
+
++) Tạo một biến
+
+\- Dưới đây là mã để tạo biến    favAnimal    trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+favAnimal ="Tin Tin"
+
+print("Tôi tên là " + favAnimal)
+
+kết quả: Tôi tên là Tin Tin
+
+
+
+\#Đối với JavaScript:
+
+const favAnimal = "TinTin";
+
+console.log("Tôi tên là " + favAnimal);
+
+kết quả:  Tôi tên là TinTin
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args)
+
+{
+
+&nbsp;   String favAnimal = "TinTin";
+
+&nbsp;   System.out.println("Tôi tên là " + favAnimal);
+
+&nbsp; }
+
+}
+
+kết quả: Tôi tên là TinTin
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  string favAnimal = "TinTin";
+
+&nbsp;  cout << "Tôi tên là " + favAnimal;
+
+&nbsp;  return 0;
+
+}
+
+kết quả: Tôi tên là TinTin
+
+
+
+\- Biến có thể chứa nhiều loại dữ liệu khác nhau như số nguyên, số thập phân hoặc văn bản.
+
+
+
+LƯU Ý: Khi tạo biến trong các ngôn ngữ lập trình như C/C++ và Java, chúng ta phải cho máy tính biết biến đó chứa loại dữ liệu nào. Để làm được điều đó, chúng ta cần viết ví dụ    int    trước tên biến, nếu biến chứa một số nguyên
+
+
+
++) Làm việc với các biến
+
+\- Như chúng ta vừa thấy trong ví dụ trước, một giá trị có thể được lưu trữ trong một biến. Và nếu bạn chạy mã ví dụ ở trên, bạn sẽ thấy cách một biến được in ra.
+
+\- Chúng ta cũng có thể làm nhiều việc khác với biến, như thực hiện phép toán hoặc kết hợp biến với chuỗi văn bản.
+
+
+
++) Thêm một biến vào một chuỗi
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+a = "TinTin"
+
+print("My name is " + a)
+
+kết quả: My name is TinTin
+
+
+
+\#Đối với JavaScript:
+
+const a = "TinTin";
+
+console.log("My name is " + a);
+
+kết quả: My name is TinTin
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;   public static void main(String\[] args) {
+
+&nbsp;         String a = "TinTin";
+
+&nbsp;         System.out.println("My name is " + a);
+
+&nbsp;    }
+
+}
+
+kết quả: My name is TinTin
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string a = "TinTin";
+
+&nbsp; cout << "My name is " + a;
+
+&nbsp; return 0; 
+
+}
+
+kết quả: My name is TinTin
+
+
+
++) Thêm hai biến chuỗi khác nhau
+
+\- Bạn có thể cộng hai biến chuỗi lại với nhau để tạo thành một câu, bằng cách sử dụng toán tử     +      , như thế này:
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+a ="Đỗ Nguyễn "
+
+b = "TinTin"
+
+print(a + b)
+
+kết quả: Đỗ Nguyễn TinTin
+
+
+
+\#Đối với JavaScript:
+
+const a = "Đỗ Nguyễn ";
+
+const b = "TinTin";
+
+console.log(a + b);
+
+kết quả: Đỗ Nguyễn TinTin
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;   public static void main(String\[] args) {
+
+&nbsp;       String a = "Đỗ Nguyễn ";
+
+&nbsp;       String b = "TinTin";
+
+&nbsp;       System.out.println(a + b);
+
+&nbsp;   }
+
+}
+
+kết quả: Đỗ Nguyễn TinTin
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string a = "Đỗ Nguyễn";
+
+&nbsp; string b = "TinTin";
+
+&nbsp; cout << a + b;
+
+&nbsp; return 0;
+
+}
+
+kết quả: Đỗ Nguyễn TinTin
+
+
+
++) Thêm hai biến số
+
+\- Nếu các biến là giá trị số, bạn có thể thực hiện các phép toán trên chúng, như cộng hai số:
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+a = 5
+
+b 10
+
+print(a+b)
+
+kết quả: 15
+
+
+
+\#Đối với JavaScript
+
+const a = 10;
+
+const b = 20;
+
+console.log(a + b);
+
+kết quả: 30
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;   public static void main(String\[] args) {
+
+&nbsp;       int a = 100;
+
+&nbsp;       int b = 400;
+
+&nbsp;       System.out.println(a+b);
+
+&nbsp;  }
+
+}
+
+kết quả: 500
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; int a = 5;
+
+&nbsp; int b = 5;
+
+&nbsp; cout << a + b;
+
+&nbsp;  return 0;
+
+}
+
+kết quả: 10
+
+
+
+(ÁP DỤNG TƯƠNG TỰ CHO CÁC PHÉP TOÁN KHÁC NHƯ:   -  \*   /   %   //    \*\*  ,... )
+
+
+
++) Một cách khác để cộng hai biến là tạo một biến bổ sung    c     để lưu tổng và trình bày câu trả lời bằng một chuỗi văn bản:
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+a = 6
+
+b = 8
+
+print("a is " + str(a) + ", and b is " + str(b))
+
+c = a + b
+
+print("The sum a + b is " + str(c))
+
+kết quả: a is 2, and b is 3
+
+&nbsp;             The sum a + b is 5
+
+
+
+\#Đối với JavaScript:
+
+const a = 4;
+
+const b = 9;
+
+console.log("a is " + a + ", and b is " + b);
+
+const c = a + b;
+
+console.log("The sum a + b is " + c);
+
+kết quả: a is 4, and b is 9
+
+&nbsp;             The sum a + b is 13
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;      int a = 3;
+
+&nbsp;      int b = 7;
+
+&nbsp;      System.out.println("a is " + a + ", and b is " + b);
+
+&nbsp;      int c = a + b;
+
+&nbsp;      System.out.println("The sum a + b is " + c);
+
+&nbsp;  }
+
+}
+
+kết quả: a is 3, and b is 7
+
+&nbsp;             The sum a + b is 10
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  int a = 7;
+
+&nbsp;  int b = 5;
+
+&nbsp;  int c = a + b;
+
+&nbsp;  cout << "The sum a + b is " + to\_string(c);
+
+}
+
+kết quả: The sum a + b is 12
+
+
+
++) Tăng một biến
+
+\- Chúng ta có thể tạo một biến và cập nhật giá trị bằng cách thêm 1 vào biến đó, như thế này:
+
+\- Tăng một biến là một hoạt động phổ biến trong lập trình và thường được sử dụng trong các vòng lặp. Trên thực tế, nó phổ biến đến mức nhiều ngôn ngữ lập trình có cách viết tắt cho nó, như ++trong C/C++ và Java, hoặc +=trong Python.
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+a = 2
+
+a = a + 1     # hoặc a += 
+
+print(a)
+
+kết quả:  3
+
+
+
+\#Đối với JavaScript:
+
+let a = 2;
+
+a = a + 1;     # hoặc a++;
+
+console.log(a);
+
+kết quả: 3
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;    int a = 2;
+
+&nbsp;    a = a + 1;  # hoặc a++;
+
+&nbsp;    System.out.println(a);
+
+&nbsp;  }
+
+}
+
+kết quả: 3
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  int a = 2;
+
+&nbsp;  a = a +1;      # hoặc a++;
+
+&nbsp;  cout << a;
+
+&nbsp;  return 0;
+
+}
+
+kết quả: 3
+
+&nbsp;
+
++) Giảm một biến
+
+\- Nếu chúng ta muốn giảm một biến, chúng ta có thể làm theo cách tương tự như tăng. Và số chúng ta muốn giảm có thể là bất kỳ số nào, không chỉ là 1.
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+a = 4
+
+a = a - 1             #hoặc a -=
+
+print(a)
+
+kêt quả: 3
+
+
+
+\#Đối với JavaScript:
+
+let a = 4
+
+a = a - 1               #hoặc a -=    ;
+
+console.log(a);
+
+kết quả: 3
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;      int a = 4; 
+
+&nbsp;      a = a -1;         #hoặc a -=   ; 
+
+&nbsp;      System.out.println(a);
+
+&nbsp;  }
+
+}
+
+kết quả: 3
+
+
+
+\# Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int mai() {
+
+&nbsp;  int a = 4;
+
+&nbsp;  a = a - 1;              # hoặc a -=   ;
+
+&nbsp;  cout << a;
+
+&nbsp;  return 0;
+
+}
+
+kết quả: 3
+
+
+
++) Sử dụng biến trong câu lệnh if
+
+\- Chúng ta có thể sử dụng một biến trong câu lệnh if như một phần của điều kiện, như thế này:
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+temperature = 25
+
+print("Temperature: " + str(temperature) + "°C")
+
+if temperature > 20:
+
+&nbsp;   print("It is warm")
+
+else:
+
+&nbsp;   print("It is not warm")
+
+kết quả: Temperature: 25°C
+
+&nbsp;              It is warm
+
+
+
+\#Đối với JavaScript:
+
+const temperature = 25;
+
+console.log("Temperature: " + temperature + "°C");
+
+if (temperature > 20) {
+
+&nbsp;  console.log("It is warm");
+
+} else {
+
+&nbsp;     console.log("It is not warm");
+
+}
+
+kết quả: Temperature: 25°C
+
+&nbsp;              It is warm
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;   public static void main(String\[] args) {
+
+&nbsp;      int temperature = 25;
+
+&nbsp;      System.out.println("Temperature: " + temperature + "°C");
+
+&nbsp;      if (temperature > 20) {
+
+&nbsp;         System.out.println("It is warm");
+
+}     else {
+
+&nbsp;         System.out.println("It is not warm");
+
+&nbsp;   }
+
+&nbsp; }
+
+}
+
+kết quả: Temperature: 25°C
+
+&nbsp;              It is warm
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  int temperature = 25;
+
+&nbsp;  cout << "Temperature: " + to\_string(temperature) + "°C\\n";
+
+&nbsp;  if (temperature > 20) {
+
+&nbsp;     cout << "It is warm\\n";
+
+} else {
+
+&nbsp;      cout << "It is not warm\\n";
+
+&nbsp;  }
+
+&nbsp;      return 0;
+
+}
+
+kết quả: Temperature: 25°C
+
+&nbsp;              It is warm
+
+
+
+LƯU Ý: trong C++  phương thức    \\n     nghĩa là bắt đầu một dòng mới(newline) để tiếp code tiếp theo, Nếu không có    \\n    , nội dung tiếp theo sẽ được in trên cùng một dòng.
+
+
+
++) Tên biến(The Variable Name)
+
+\- Có một số quy tắc áp dụng khi đặt tên biến. Một số quy tắc dành riêng cho ngôn ngữ lập trình, một số khác áp dụng cho tất cả các ngôn ngữ lập trình:
+
+&nbsp;      1.  Tên biến không được chứa khoảng trắng.
+
+&nbsp;      2.  Tên biến không thể bắt đầu bằng số.
+
+&nbsp;      3.  Tên biến không thể là một từ dành riêng như if, else, for, function, v.v...
+
+==> Để dễ đọc, người ta thường sử dụng    camelCase(chữ cái lạc đà)     hoặc     snake\_case(chữ cái rắn)     khi đặt tên biến, vì vậy thay vì myfavanimal, chúng ta có thể sử dụng myFavAnimal   hoặc    my\_fav\_animal.
+
+&nbsp;       (Camel case thường dùng cho JavaScript, Java, C# , Snake case thường dùng cho Python, Ruby).
+
+
+
+\*\*\* If Statements in Programming(Mệnh đề if trong lập trình) \*\*\*
+
+\- Câu lệnh  if  sẽ chạy một khối mã nếu điều kiện là đúng.
+
+VÍ DỤ tạo cục xúc sắc bằng lệnh if
+
+dice = random.randint(1,6)
+
+if dice == 6:
+
+&nbsp;  print("You got 6! 🥳")
+
+&nbsp;  launchConfetti()             #Đây là hiệu ứng pháo giấy gắn cho đẹp nếu ra đúng kết quả
+
+else:
+
+&nbsp; print("Try again")
+
+kết quả:....
+
+
+
++) Dùng   if    trong các ngôn ngữ lập trình dưới đây:
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+import random 
+
+dice = random.randint(1,6)
+
+&nbsp; print("You rolled a " + str(dice))
+
+if dice == 6:
+
+&nbsp; print("You got 6!🥳")
+
+else: 
+
+&nbsp; print("Try again")
+
+
+
+\#Đối với JavaScript:
+
+const dice = Math.floor(Math.random() \* 6) + 1;
+
+console.log("You rolled a " + dice);
+
+if (dice == 6) {
+
+&nbsp; console.log("You got 6!🥳");
+
+}
+
+else {
+
+&nbsp; console.log("Try again")
+
+}
+
+
+
+\#Đối với Java:
+
+import java.util.Random;
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;   Random random = new Random();
+
+&nbsp;   int dice = random.nextInt(6) + 1;
+
+&nbsp;   System.out.println("You rolled a " + dice);
+
+&nbsp;   if (dice == 6) {
+
+&nbsp;      System.out.println("You got 6!🥳");
+
+}  else {
+
+&nbsp;       System.out.println("Try again");
+
+&nbsp;   }
+
+&nbsp; }
+
+}
+
+
+
+\#Đối với C++: 
+
+\#include <iostream>
+
+\#include <cstdlib>
+
+\#include <ctime>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  srand(time(nullptr));
+
+&nbsp;  int dice = rand() % 6 + 1;
+
+&nbsp;  cout << "You rolled a " + to\_string(dice) + "\\n";
+
+&nbsp;  if (dice == 6) {
+
+&nbsp;    cout << "You got 6!🥳";
+
+} else {
+
+&nbsp;     cout << "Try again\\n";
+
+&nbsp;  }
+
+&nbsp;    return 0;
+
+}
+
+
+
+? Khi nào tôi nên sử dụng câu lệnh If ?
+
+&nbsp;  - Khi bạn muốn chương trình của mình thực hiện hành động khác nhau tùy theo tình huống, bạn nên sử dụng câu lệnh if.
+
+
+
++) If  ,   Else  ,   Else If
+
+\- Câu lệnh if luôn bắt đầu bằng dấu if.
+
+\- Câu lệnh if có thể chứa 0 hoặc nhiều else if, và 0 hoặc 1 else.
+
+\- Khi else có mặt, nó phải đứng cuối cùng, sau tất cả else if.
+
+\- Câu lệnh else đảm bảo rằng một (và chỉ một) khối mã sẽ được thực thi.
+
+
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+age = 21
+
+print("Age " + str(age))
+
+if age > 18:
+
+&nbsp; print("You are an adult!")
+
+
+
+\#Đối với JavaScript:
+
+const age = 21;
+
+console.log("Age " + age);
+
+if (age > 18) {
+
+&nbsp; console.log("You are an adult")
+
+}
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;    int age = 21;
+
+&nbsp;    System.out.println("Age " + age);
+
+&nbsp;    if (age > 18) {
+
+&nbsp;    System.out.println("You are an adult");
+
+&nbsp; }
+
+}
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; int age = 21;
+
+&nbsp; cout << "Age: " + to\_string(age) + "\\n";
+
+&nbsp; if (age > 18) {
+
+&nbsp;   cout << "You are an adult";
+
+&nbsp; }
+
+&nbsp;  return 0;
+
+}
+
+
+
+\- Sử dụng thêm câu lệnh Else
+
+
+
+\#Đối với Python:
+
+age = 21
+
+print("Age: " + str(age))
+
+if age > 18:
+
+&nbsp; print("You are an adult!")
+
+else:
+
+&nbsp; print("You are not an adult yet")
+
+
+
+\#Đối với JavaScript:
+
+const age =  21
+
+console.log("Age: " + age);
+
+if (age > 18) {
+
+&nbsp;  console.log("You are an adult!");
+
+}else {
+
+&nbsp;   console.log("You are not an adult yet");
+
+&nbsp;  }
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main (String\[] args) {
+
+&nbsp;    int age = 21;
+
+&nbsp;    System.out.println("Age: " + age);
+
+&nbsp;    if (age > 18) {
+
+&nbsp;      System.out.println("You are an adult!");
+
+}   else {
+
+&nbsp;       System.out.println("You are not an adult yet");
+
+&nbsp;    }
+
+&nbsp; }
+
+&nbsp;}
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; int age = 21;
+
+&nbsp; cout << "Age: " + to\_string(age) + "\\n";
+
+&nbsp; if (age > 21) {
+
+&nbsp;    cout << "You are an adult!";
+
+} else {
+
+&nbsp;     cout << "You are not an adult";
+
+&nbsp; }  
+
+&nbsp;   return 0;
+
+}
+
+
+
+\- Sử dụng thêm câu lệnh Else If
+
+
+
+\#Đối với Python:
+
+age = 21
+
+print("Age: " + str(age))
+
+if age < 15:
+
+&nbsp; print("You are a child")
+
+elif age < 18:
+
+&nbsp; print("You are a teenager")
+
+else:
+
+&nbsp; print("You are an adult")
+
+
+
+\#Đối với JavaScript:
+
+const age = 21;
+
+console.log("Age: " + age);
+
+if (age <15) {
+
+&nbsp;  console.log("You are a child");
+
+} else if (age < 18) {
+
+&nbsp;   console.log("You are a teenager");
+
+}
+
+&nbsp;else {
+
+&nbsp;  console.log("You are an adult");
+
+}
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;    int age = 21;
+
+&nbsp;    System.out.println("Age: " + age);
+
+&nbsp;    if (age < 15) {
+
+&nbsp;       System.out.println("You are a child");
+
+}   else if (age < 18) {
+
+&nbsp;       System.out.println("You are a teenager");
+
+}
+
+&nbsp;    else {
+
+&nbsp;        System.out.println("You are an adult"); 
+
+&nbsp;  }
+
+&nbsp;}
+
+}
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; int age = 21;
+
+&nbsp; cout << "Age: " + to\_string(age) + "\\n";
+
+&nbsp; if  (age < 15) {
+
+&nbsp;  cout << "You are a child";
+
+&nbsp;} else if (age < 18) {
+
+&nbsp; cout << "You are a teenager";
+
+}
+
+&nbsp; else { 
+
+&nbsp;   cout << "You are an adult";
+
+&nbsp; } 
+
+&nbsp; return 0;
+
+}
+
+
+
++) Các câu lệnh If lồng nhau
+
+\- Một câu lệnh if lồng nhau là một câu lệnh if bên trong một câu lệnh if khác.
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+age = 19
+
+print('Age: ' + str(age))
+
+
+
+if age < 13:
+
+&nbsp; print('You are a child')
+
+elif age < 20:
+
+&nbsp; print('You are a teenager')
+
+&nbsp; if age > 17:
+
+&nbsp;   print('and an adult!') 
+
+else:
+
+&nbsp; print('You are an adult')
+
+
+
+\#Đối với C++:
+
+const age = 19;
+
+console.log('Age: ' + age);
+
+if (age < 13) {
+
+&nbsp; console.log('You are a child');
+
+} else if (age < 20) {
+
+&nbsp; console.log('You are a teenager');
+
+&nbsp; if (age > 17) {
+
+&nbsp;   console.log('and an adult!');
+
+&nbsp; }
+
+} else {
+
+&nbsp; console.log('You are an adult');
+
+}
+
+
+
+\#Đối vơi Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;   int age = 19;
+
+&nbsp;   System.out.println("Age: " + age);
+
+&nbsp;   if (age < 13) {
+
+&nbsp;     System.out.println("You are a child");
+
+&nbsp;   } else if (age < 20) {
+
+&nbsp;     System.out.println("You are a teenager");
+
+&nbsp;     if (age > 17) {
+
+&nbsp;       System.out.println("and an adult!");
+
+&nbsp;     }
+
+&nbsp;   } else {
+
+&nbsp;     System.out.println("You are an adult");
+
+&nbsp;   }
+
+&nbsp; }
+
+}
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; int age = 19;
+
+&nbsp; cout << "Age: " + to\_string(age) + "\\n";
+
+&nbsp; if (age < 13) {
+
+&nbsp;   cout << "You are a child";
+
+&nbsp; } else if (age < 20) {
+
+&nbsp;   cout << "You are a teenager";
+
+&nbsp;   if (age > 17) {
+
+&nbsp;     cout << "\\nand an adult!";
+
+&nbsp;   }
+
+&nbsp; } else {
+
+&nbsp;   cout << "You are an adult";
+
+&nbsp; }
+
+&nbsp; return 0;
+
+}
+
+
+
+\*\*\* Arrays in Programming(Mảng trong lập trình) \*\*\*
+
+\- Mảng được tạo ra để lưu trữ nhiều giá trị cùng nhau.
+
++) Mảng là gì?
+
+\- Mảng là tập hợp các giá trị.
+
+
+
++) Tôi có thể làm gì với một mảng?
+
+\- Mảng giúp làm việc với các nhóm giá trị dễ dàng hơn so với việc sử dụng biến riêng của mỗi giá trị.
+
+\- Thay vì tạo từng biến và print từng cái chúng ta có thể dùng mảng gộp lại với nhau để tiết kiệm thời gian.
+
+
+
++) Với một mảng, bạn có thể:
+
+&nbsp;   - Lưu trữ một tập hợp các số, từ hoặc đối tượng.
+
+&nbsp;   - Truy cập bất kỳ giá trị nào bằng cách sử dụng chỉ mục (vị trí) của giá trị đó.
+
+&nbsp;   - Đọc, cập nhật, chèn hoặc xóa bất kỳ giá trị nào trong mảng.
+
+
+
++) Tạo một mảng:
+
+\- Khi tạo một mảng, chúng ta phải chỉ định tên mảng và các giá trị bên trong mảng đó.
+
+
+
+VÍ DỤ:
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+myFruits = \["banana", "apple", "orange"]
+
+print(myFruits)
+
+kết quả: \['banana', 'apple', 'orange']
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \["banana", "apple", "orange"];
+
+console.log(myFruits);
+
+kết quả:  banana,apple,orange
+
+
+
+\#Đối với Java:
+
+import java.util.Arrays;
+
+public class Main {  
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;    String\[] myFruits = {"banana", "apple", "orange"};
+
+System.out.println(Arrays.toString(myFruits));
+
+&nbsp; }
+
+}
+
+kết quả:  \[banana, apple, orange]
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string myFruits\[] = {"banana","apple", "orange"};
+
+&nbsp; for (int i = 0; i < 3; i++) {
+
+&nbsp;  cout << myFruits\[i] + "\\n";
+
+}  
+
+&nbsp;  return 0;
+
+}
+
+kết quả:  banana
+
+&nbsp;              apple
+
+&nbsp;              orange
+
+
+
++) Các phép toán mảng
+
+\- Mảng có thể được đọc và xử lý theo nhiều cách khác nhau, sau đây là một số điều phổ biến bạn có thể làm với mảng:
+
+Operation	                 Description
+
+read	                                 Reads a value from an index in the array.
+
+update	                         Updates the existing value at an array index position.
+
+insert	                         Inserts a new value in the array, in addition to the existing values.
+
+remove	                         Removes a value from the array at a given index position.
+
+length	                         Gives us the number of values in the array. The number of values is the length of an array.
+
+loop	                                 Visits each value in the array, using a loop.
+
+
+
++) Đọc giá trị mảng
+
+\- Để đọc giá trị mảng, chúng ta sử dụng tên mảng cùng với chỉ số của giá trị chúng ta muốn đọc trong dấu ngoặc vuông, ví dụ như    myFruits\[giá trị muốn đọc]
+
+
+
+VÍ DỤ:
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+myFruits = \["banana", "apple", "orange"]
+
+print(myFruits\[0])
+
+kết quả:  banana
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \["banana", "apple", "orange"];
+
+console.log(myFruits\[0]);
+
+kết quả: banana
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;    String\[] myFruits = {"banana", "apple", "orange"};
+
+&nbsp;    System.out.println(myFruits\[0]);
+
+&nbsp; }
+
+}
+
+kết quả:  banana
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string myFruits\[] = {"banana", "apple", "orange"};
+
+&nbsp; cout << myFruits\[0];
+
+} 
+
+kết quả:  banana
+
+
+
++) Cập nhật giá trị mảng
+
+\- Để cập nhật giá trị trong một mảng, chúng ta sử dụng tên mảng cùng với vị trí chỉ mục của giá trị mà chúng ta muốn cập nhật,  ví dụ  myFruits\[giá trị muốn cập nhât] = giá trị mới
+
+
+
+VÍ DỤ:
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+myFruits = \["banana", "apple", "orange"]
+
+myFruits\[0] = "mango"
+
+print(myFruits)
+
+kết quả:  \['mango', 'apple', 'orange']
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \["banana", "apple", "orange"];
+
+myFruits\[0] = "mango";
+
+console.log(myFruits)
+
+kết quả:  mango,apple,orange
+
+
+
+\#Đối với Java:
+
+import java.util.Arrays;
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;  String\[] myFruits = {"banana", "apple", "orange"};
+
+&nbsp;  myFruits\[0] = "mango";
+
+&nbsp;  System.out.println(Arrays.toString(myFruits));
+
+&nbsp; }
+
+}
+
+kết quả:  \[mango, apple, orange]
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string myFruits\[] = {"banana", "apple", "orange"};
+
+&nbsp; myFruits\[0] = "mango";
+
+&nbsp; for (int i = 0; i < 3; i++) {
+
+&nbsp;  cout << myFruits\[i] + "\\n";
+
+&nbsp; }
+
+&nbsp; return 0;
+
+}
+
+kết quả:  mango
+
+&nbsp;              apple
+
+&nbsp;              orange
+
+
+
++) Chèn một giá trị mảng
+
+\- Để chèn một giá trị vào mảng, ngoài các giá trị hiện có, chúng ta cần:
+
+&nbsp;   - tên mảng
+
+&nbsp;   - một lệnh để thực hiện thao tác chèn
+
+&nbsp;   - giá trị được chèn vào
+
+(Ví dụ như  myFruits.giá trị chèn(giá trị được chèn vào)       #giá trị chèn tùy thuộc vào từng ngôn ngữ khác nhau 
+
+==> Giá trị mới sẽ được chèn vào cuối mảng.
+
+
+
+VÍ DỤ:
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+myFruits = \['banana','apple','orange']
+
+myFruits.append('kiwi')     #append trong Python dùng để chèn giá trị khác
+
+print(myFruits)
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \['banana','apple','orange'];
+
+myFruits.push('kiwi');     #push trong Javascript dùng để chèn giá trị khác
+
+console.log(myFruits);
+
+kết quả:  \['banana', 'apple', 'orange', 'kiwi']
+
+
+
+\#Đối với Java:
+
+import java.util.ArrayList;
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;     ArrayList<String> myFruits = new
+
+ArrayList<String>();
+
+&nbsp;     myFruits.add("banana");     #add trong Java dùng để chèn giá trị khác
+
+&nbsp;     myFruits.add("apple");
+
+&nbsp;     myFruits.add("orange");
+
+&nbsp;     myFruits.add("mango");
+
+&nbsp;     System.out.println(myFruits);
+
+&nbsp;  }
+
+}
+
+kết quả:  \[banana, apple, orange, mango]
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <vector>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; vector<string> myFruits = {"banana", "apple", "orange"};
+
+&nbsp; myFruits.push\_back("mango");    #push\_back trong C++ dùng để chèn giá trị khác
+
+&nbsp; for (const string\& fruit: myFruits) {
+
+&nbsp;    cout << fruit + " ";
+
+&nbsp; }
+
+&nbsp;  cout << "\\n";
+
+&nbsp;  return 0; 
+
+}
+
+kết quả:  banana apple orange mango 
+
+
+
+LƯU Ý: Mảng động là một mảng có thể thay đổi kích thước, giống như các thao tác chèn và xóa. Trong những trường hợp mảng thay đổi kích thước, chúng ta sử dụng ArrayList trong Java và vector trong C++.
+
+
+
+\- Giá trị cũng có thể được thêm vào một vị trí cụ thể trong mảng bằng cách sử dụng chỉ mục như sau:
+
+\#Đối với Python:
+
+myFruits = \["banana", "apple", "orange"]
+
+myFruits.insert(1, "mango")
+
+print(myFruits)
+
+kết quả:  \['banana', 'mango', 'apple', 'orange']
+
+
+
+\#Đối với JavaScript
+
+const myFruits = \["banana", "apple","orange"];
+
+myFruits.splice(1,0,"mango");
+
+console.log(myFruits);
+
+kết quả:  banana,mango,apple,orange
+
+
+
+\#Đối với Java:
+
+import java.util.ArrayList;
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args)
+
+{
+
+&nbsp;  ArrayList<String> myFruits = new
+
+ArrayList<String>();
+
+&nbsp;  myFruits.add("banana");
+
+&nbsp;  myFruits.add("apple");
+
+&nbsp;  myFruits.add("mango");
+
+&nbsp;  myFruits.add("orange");
+
+&nbsp;  System.out.println(myFruits);
+
+&nbsp; }
+
+}
+
+kết quả:  \[banana, apple, mango, orange]
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+\#include <vector>
+
+using namespace std;
+
+int main() {
+
+&nbsp; vector<string> myFruits = {"banana","apple","orange"};
+
+&nbsp; myFruits.insert(myFruits.begin()  + 1, "mango");
+
+&nbsp; for(const string\& fruit: myFruits) {
+
+&nbsp;    cout << fruit << " ";
+
+&nbsp; }
+
+&nbsp;  cout << "\\n";
+
+&nbsp;  return 0;
+
+}
+
+kết quả: banana mango apple orange 
+
+
+
++) Xóa một giá trị mảng
+
+\- Giá trị mảng được loại bỏ bằng cách chỉ định chỉ mục nơi giá trị cần bị loại bỏ.
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+myFruits = \["banana","apple","orange"]
+
+myFruits.pop(1)
+
+print(myFruits)
+
+kết quả:  \['banana', 'orange']
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \["banana","apple","orange"];
+
+myFruits.splice(1,1);
+
+console.log(myFruits);
+
+kết quả:  banana,orange
+
+
+
+\#Đối với Java:
+
+import java.util.ArrayList;
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp; ArrayList<String> myFruits = new
+
+ArrayList<String>();
+
+&nbsp; myFruits.add("banana");
+
+&nbsp; myFruits.add("apple");
+
+&nbsp; myFruits.add("orange");
+
+&nbsp; myFruits.remove(1);
+
+&nbsp; System.out.println(myFruits);
+
+&nbsp;}
+
+}
+
+kết quả:  \[banana, orange]
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+\#include <vector>
+
+using namespace std;
+
+int main() {
+
+&nbsp; vector<string> myFruits = {"banana","apple","orange"};
+
+&nbsp;myFruits.erase(myFruits.begin() +1);
+
+&nbsp;for(const string\& fruit: myFruits){
+
+&nbsp; cout << fruit << " ";
+
+&nbsp;}
+
+&nbsp; cout << "\\n";
+
+&nbsp; return 0;
+
+}
+
+kết quả:  banana orange 
+
+
+
+\- Một giá trị cũng có thể được xóa khỏi cuối mảng mà không cần sử dụng chỉ mục (trừ Java)
+
+\#Đối với Python:
+
+myFruits = \['banana','apple','orange']
+
+myFruits.pop()
+
+print(myFruits)
+
+kết quả:  \['banana', 'apple']
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \['banana','apple','orange'];
+
+myFruits.pop();
+
+console.log(myFruits);
+
+kết quả:  banana,apple
+
+
+
+\#Đối với Java:
+
+import java.util.ArrayList;
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp; ArrayList<String> myFruits = new
+
+ArrayList<String>();
+
+&nbsp;  myFruits.add("banana");
+
+&nbsp;  myFruits.add("apple");
+
+&nbsp;  myFruits.add("orange");
+
+&nbsp;  myFruits.remove(myFruits.size() - 1);
+
+&nbsp;  System.out.println(myFruits);
+
+&nbsp;}
+
+}
+
+kết quả:  \[banana, apple]
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+\#include <vector>
+
+using namespace std;
+
+int main() {
+
+&nbsp; vector<string> myFruits = {"banana","apple","orange"};
+
+&nbsp; myFruits.pop\_back();
+
+&nbsp; for(const string\& fruit: myFruits){
+
+&nbsp;  cout << fruit + " ";
+
+&nbsp;}
+
+&nbsp;cout << "\\n";
+
+&nbsp;return 0;
+
+}
+
+kết quả:  banana apple 
+
+
+
++) Tìm độ dài của một mảng
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+myFruits = \["banana", "apple", "orange"])
+
+print(len(myFruits))
+
+kết quả:   3
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \["banana", "apple", "orange"];
+
+console.log(myFruits.length);
+
+kết quả:  3
+
+
+
+\#Đối với Java:
+
+import java.util.ArrayList;
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;   ArrayList<String>myFruits = new
+
+ArrayList<String>();
+
+&nbsp;   myFruits.add("banana");
+
+&nbsp;   myFruits.add("apple");
+
+&nbsp;   myFruits.add("orange");
+
+&nbsp;   System.out.println(myFruits.size());
+
+&nbsp; }
+
+}
+
+kết quả:   3
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <vector>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  vector<string> myFruits {"banana", "apple", "orange"};
+
+&nbsp;  cout << myFruits.size();
+
+&nbsp;  return 0;
+
+}
+
+kết quả:   3
+
+
+
++) Lặp qua một mảng
+
+\- Lặp qua một mảng có nghĩa là xem xét mọi giá trị trong mảng.
+
+\- Sau đây là cách chúng ta có thể lặp qua mảng myFruits bằng vòng lặp for, in ra mọi giá trị
+
+\#Đối với Python:
+
+myFruits =\["banana", "apple", "orange"]
+
+for fruit in myFruits:
+
+&nbsp; print(fruit)
+
+kết quả:   banana
+
+&nbsp;               apple
+
+&nbsp;               orange
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \["banana", "apple", "orange"];
+
+for (let fruit of myFruits) {
+
+&nbsp;  console.log(fruit);
+
+}
+
+kết quả:    banana
+
+&nbsp;                apple
+
+&nbsp;                orange
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp; String\[] myFruits = {"banana", "apple", "orange"};
+
+&nbsp; for(String fruit : myFruits) {
+
+&nbsp;     System.out.println(fruit);
+
+&nbsp;  }
+
+&nbsp;}
+
+}
+
+kết quả:    banana
+
+&nbsp;                apple
+
+&nbsp;                orange
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string myFruits\[] = {"banana", "apple", "orange"};
+
+&nbsp; for (auto fruit: myFruits) {
+
+&nbsp;   cout << fruit << "\\n";
+
+&nbsp; }
+
+&nbsp;  return 0;
+
+}
+
+kết quả:   banana
+
+&nbsp;               apple
+
+&nbsp;               orange
+
+
+
+\- Một cách khác để lặp qua một mảng là sử dụng vòng lặp for với biến đếm cho các chỉ mục, như thế này:
+
+\#Đối với Python:
+
+myFruits = \["banana", "apple", "orange"]
+
+for i in range(len(myFruits)):
+
+&nbsp; print(myFruits\[i])
+
+kết quả:  banana
+
+&nbsp;              apple 
+
+&nbsp;              orange
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \["banana", "apple", "orange"];
+
+for (let i = 0; i < myFruits.length; i++) {
+
+&nbsp; console.log(myFruits\[i]);
+
+}
+
+kết quả:   banana
+
+&nbsp;               apple
+
+&nbsp;               orange
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;  String\[] myFruits = {"banana", "apple", "orange"};
+
+&nbsp; for(int i = 0; i < myFruits.length; i++) {
+
+&nbsp;  System.out.println(myFruits\[i]);
+
+&nbsp; }
+
+&nbsp;}
+
+}
+
+kết quả:   banana
+
+&nbsp;               apple
+
+&nbsp;               orange
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string myFruits\[] = {"banana", "apple", "orange"};
+
+&nbsp; int size = sizeof(myFruits) / sizeof(myFruits\[0]);
+
+&nbsp; for(int i = 0; i < size; i++) {
+
+&nbsp;  cout << myFruits\[i] + "\\n";
+
+&nbsp;}
+
+&nbsp; return 0;
+
+}
+
+kết quả:   banana
+
+&nbsp;               apple
+
+&nbsp;               orange
+
+
+
+\- Dưới đây là 1 ví dụ về việc lặp qua một mảng tên để tìm kiếm "Bob":
+
+\#Đối với Python:
+
+listFnames = \["Jones", "Jill", "Lisa", "Stan", "Bob", "Alice"]
+
+for i in range(len(listFnames)):
+
+&nbsp; print(listFnames\[i])
+
+&nbsp; if listFnames\[i] == "Bob":
+
+&nbsp;  print("Found Bob!")
+
+&nbsp;  break
+
+kết quả:   Jones
+
+&nbsp;               Jill
+
+&nbsp;               Lisa
+
+&nbsp;               Stan
+
+&nbsp;               Bob
+
+&nbsp;            Found Bob!
+
+
+
+\#Đối với JavaScript:
+
+const listfNames = \['Jones','Jill','Lisa','Stan','Bob','Alice'];
+
+
+
+for (let i = 0; i < listfNames.length; i++) {
+
+&nbsp; console.log(listfNames\[i]);
+
+&nbsp; if (listfNames\[i] === 'Bob') {
+
+&nbsp;   console.log('Found Bob!');
+
+&nbsp;   break;
+
+&nbsp; }
+
+}
+
+kết quả:   Jones
+
+&nbsp;               Jill
+
+&nbsp;               Lisa
+
+&nbsp;               Stan
+
+&nbsp;               Bob
+
+&nbsp;           Found Bob!
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;   String\[] listfNames = {"Jones", "Jill", "Lisa", "Stan", "Bob", "Alice"};
+
+
+
+&nbsp;   for (int i = 0; i < listfNames.length; i++) {
+
+&nbsp;     System.out.println(listfNames\[i]);
+
+&nbsp;     if (listfNames\[i] == "Bob") {
+
+&nbsp;       System.out.println("Found Bob!");
+
+&nbsp;       break;
+
+&nbsp;     }
+
+&nbsp;   }
+
+&nbsp; }
+
+}
+
+kết quả:   Jones
+
+&nbsp;               Jill
+
+&nbsp;               Lisa
+
+&nbsp;               Stan
+
+&nbsp;               Bob
+
+&nbsp;           Found Bob!
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string listfNames\[] = {"Jones", "Jill", "Lisa", "Stan", "Bob", "Alice"};
+
+&nbsp; int size = sizeof(listfNames) / sizeof(listfNames\[0]);
+
+&nbsp; for (int i = 0; i < size; i++) {
+
+&nbsp;   cout << listfNames\[i] + "\\n";
+
+&nbsp;   if (listfNames\[i]  == "Bob") {
+
+&nbsp;    cout << "Found Bob!\\n";
+
+&nbsp;    break;
+
+&nbsp; } 
+
+&nbsp;} 
+
+&nbsp;    return 0;
+
+}
+
+kết quả:    Jones
+
+&nbsp;                Jill
+
+&nbsp;                Lisa
+
+&nbsp;                Stan
+
+&nbsp;                Bob
+
+&nbsp;             Found Bob!
+
+
+
++) Định nghĩa nghiệm ngặt của một mảng
+
+\- Khái Niệm Chung: Mảng là một tập hợp các giá trị, nhưng có sự khác biệt giữa các ngôn ngữ lập trình.
+
+
+
+&nbsp;+) Đặc Điểm của Mảng:
+
+\- Chiều Dài Cố Định:
+
+Độ dài của mảng không thể thay đổi sau khi đã được định nghĩa. Ví dụ: Trong C, nếu mảng có 4 giá trị, không thể thêm giá trị thứ 5 mà không tạo mảng mới.
+
+Cùng Một Kiểu Dữ Liệu:
+
+Tất cả các giá trị trong mảng phải có cùng kiểu dữ liệu (số nguyên, số thực, ký tự, chuỗi, v.v.).
+
+
+
+\- Lưu Trữ Liên Tục trong Bộ Nhớ:
+
+Các giá trị được lưu trữ liên tiếp trong bộ nhớ, giúp truy cập nhanh hơn.
+
+
+
+\- Khó Khăn và Lỗi:
+
+Việc sử dụng mảng theo cách nghiêm ngặt có thể gây khó khăn trong việc thực hiện một số thao tác, dễ dẫn đến lỗi.
+
+Giải Pháp cho Mảng Linh Hoạt:
+
+Để có mảng linh hoạt hơn trong các ngôn ngữ như C hoặc Java, các nhà phát triển thường sử dụng thư viện như Python Lists, JavaScript Arrays, Java ArrayList và C++ Vectors để hỗ trợ chức năng mảng động.
+
+
+
+\- Kết Luận
+
+Mảng có định nghĩa nghiêm ngặt giúp kiểm soát chương trình nhưng cũng có thể gây khó khăn trong lập trình. Các ngôn ngữ hiện đại cung cấp các giải pháp linh hoạt hơn để giải quyết vấn đề này.
+
+
+
+\*\*\* LOOPS IN PROGRAMMING(Vòng lặp trong lập trình) \*\*\*
+
++) Vòng lặp là gì?
+
+\- Vòng lặp sẽ chạy đi chạy lại cùng một đoạn mã, miễn là điều kiện còn thỏa mãn true.
+
+
+
++) Vòng lặp While
+
+\- Vòng lặp While là giải pháp tốt nhất khi bạn không biết mã phải chạy bao nhiêu lần.
+
+&nbsp;+) Vòng lặp While là loại vòng lặp trực quan nhất vì nó giống với nhiều thứ chúng ta làm trong cuộc sống hằng ngày:
+
+&nbsp;     - Tiếp tục đi bộ (bước những bước mới) cho đến khi bạn đến đích.
+
+&nbsp;     - Chừng nào nồi còn bẩn thì hãy tiếp tục rửa.
+
+&nbsp;     - Tiếp tục đổ đầy bình xăng cho đến khi đầy bình.
+
+=> Như chúng ta đã thấy trong ví dụ trên, chúng ta không thể biết mã phải chạy bao nhiêu lần vì chúng ta không biết khi nào người dùng sẽ tung được số 6 và đó là lý do tại sao chúng ta sử dụng vòng lặp while.
+
+
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+import random
+
+dice = random.randint(1,6)
+
+print(dice)
+
+count = 1
+
+while dice != 6:
+
+&nbsp; dice = random.randint(1,6)
+
+&nbsp;  print(dice)
+
+&nbsp;  count += 1   #hoặc count = count + 1
+
+print("You got 6!")
+
+print("You rolled", count, "times")
+
+kết quả:  #run nhiều lần until trúng số 6 thì nó in ra là You got 6!  tiếp theo You rolled {số lần quay đươc sau khi ra số 6} time
+
+
+
+\#Đối với JavaScript:
+
+let dice = Math.ceil(Math.random()\*6);
+
+console.log(dice);
+
+let count = 1;
+
+while (dice != 6) {
+
+&nbsp; dice = Math.ceil(Math.random()\*6);
+
+&nbsp; console.log(dice);
+
+&nbsp; count += 1;
+
+}
+
+console.log("You got 6!");
+
+console.log("You rolled", count, "times");
+
+kết quả:  #run nhiều lần until trúng số 6 thì nó in ra là You got 6!  tiếp theo You rolled {số lần quay đươc sau khi ra số 6} times
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;   java.util.Random random = new java.util.Random();
+
+
+
+&nbsp;   int dice = random.nextInt(6) + 1;
+
+&nbsp;   System.out.println(dice);
+
+&nbsp;   int count = 1;
+
+
+
+&nbsp;   while (dice != 6) {
+
+&nbsp;     dice = random.nextInt(6) + 1;
+
+&nbsp;     System.out.println(dice);
+
+&nbsp;     count++;
+
+&nbsp;   }
+
+
+
+&nbsp;   System.out.println("You got 6!");
+
+&nbsp;   System.out.println("You rolled " + count + " times");
+
+&nbsp; }
+
+}
+
+kết quả:  #run nhiều lần until trúng số 6 thì nó in ra là You got 6!  tiếp theo You rolled {số lần quay đươc sau khi ra số 6} times
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <cstdlib>
+
+\#include <ctime>
+
+\#include <string>
+
+using namespace std;
+
+
+
+int main() {
+
+&nbsp; srand(time(nullptr));
+
+
+
+&nbsp; int dice = rand() % 6 + 1;
+
+&nbsp; cout << to\_string(dice) + "\\n";
+
+&nbsp; int count = 1;
+
+
+
+&nbsp; while (dice != 6) {
+
+&nbsp;   dice = rand() % 6 + 1;
+
+&nbsp;   cout << to\_string(dice) + "\\n";
+
+&nbsp;   count++;
+
+&nbsp; }
+
+
+
+&nbsp; cout << "You got 6!\\n";
+
+&nbsp; cout << "You rolled " + to\_string(count) + " times\\n";
+
+
+
+&nbsp; return 0;
+
+}
+
+kết quả:  #run nhiều lần until trúng số 6 thì nó in ra là You got 6!  tiếp theo You rolled {số lần quay đươc sau khi ra số 6} times
+
+
+
++) Vòng lặp for
+
+\#Đối với Python:
+
+for i in range(10, 0, -1):
+
+&nbsp; print(i)
+
+print("Trúng số!")
+
+kết quả:  10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+Trúng số!
+
+
+
+\#Đối với JavaScript:
+
+for (let i = 10; i > 0; i--) {
+
+&nbsp; console.log(i);
+
+}
+
+console.log("Trúng số!");
+
+kết quả: 10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+Trúng số!
+
+
+
+\#Đối với  Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;  for(int i = 10; i > 0; i--) {
+
+&nbsp;    System.out.println(i);
+
+}
+
+System.out.println("Trúng số!");
+
+&nbsp; }
+
+}
+
+kết quả:  10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+Trúng số!
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; for(int i = 10; i > 0; i--) {
+
+&nbsp;   cout << to\_string(i) + "\\n";
+
+}
+
+cout << "Trúng số!";
+
+return 0;
+
+}
+
+kết quả:  10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+Trúng số!
+
+
+
+LƯU Ý: Biến đếm thường đặt tên là i , j , hoặc k. Điều này giúp cho nó ngắn gọn và dễ đọc hơn. Những chữ cái này cũng được sử dụng trong Toán Học, cho những thứ tương tự.
+
+
+
++) Vòng lặp For-Each
+
+\- Đây là cách chúng ta sử dụng vòng lặp  for-each  để lặp qua các giá trị trong một mảng:
+
+\#Đối với Python:
+
+myFruits = \["banana", "apple", "orange"]
+
+for fruit in myFruits:
+
+&nbsp; print(fruit)
+
+kết quả:   banana
+
+&nbsp;               apple
+
+&nbsp;               orange
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \["banana", "apple", "orange"];
+
+&nbsp; for (let fruit of myFruits) {
+
+&nbsp;   console.log(fruit);
+
+}
+
+kết quả:  banana
+
+&nbsp;              apple
+
+&nbsp;              orange
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;     String\[] myFruits = {"banana", "apple", "orange"};
+
+&nbsp;     for (String fruit : myFruits) {
+
+&nbsp;        System.out.println(fruit);
+
+&nbsp;     }
+
+&nbsp; }
+
+}
+
+kết quả:   banana
+
+&nbsp;               apple
+
+&nbsp;               orange
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string myFruits\[] = {"banana", "apple", "orange"};
+
+&nbsp; for (auto fruit : myFruits) {
+
+&nbsp;   cout << fruit + "\\n";
+
+&nbsp; }
+
+&nbsp;  return 0; 
+
+}
+
+kết quả:  banana
+
+&nbsp;              apple
+
+&nbsp;              orange
+
+
+
+\- Một cách khác để lặp qua một mảng là sử dụng vòng lặp   for  với biến đếm cho các chỉ mục, như thế này:
+
+\#Đối với Python:
+
+myFruits = \['banana','apple','orange']
+
+for i in range(len(myFruits)):
+
+&nbsp; print(myFruits\[i])
+
+kết quả:  banana
+
+&nbsp;              apple
+
+&nbsp;              orange
+
+
+
+\#Đối với JavaScript:
+
+const myFruits = \['banana','apple','orange'];
+
+for (let i = 0; i < myFruits.length; i++) {
+
+&nbsp; console.log(myFruits\[i]);
+
+}
+
+kết quả:  banana
+
+&nbsp;              apple
+
+&nbsp;              orange
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;   String\[] myFruits = {"banana", "apple", "orange"};
+
+&nbsp;   for (int i = 0; i < myFruits.length; i++) {
+
+&nbsp;     System.out.println(myFruits\[i]);
+
+kết quả:  banana
+
+&nbsp;              apple
+
+&nbsp;              orange
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string myFruits\[] = {"banana", "apple", "orange"};
+
+&nbsp; int size = sizeof(myFruits)/sizeof(myFruits\[0]);
+
+&nbsp; for (int i = 0; i < size; i++) {
+
+&nbsp;   cout << myFruits\[i] + "\\n";
+
+&nbsp; }
+
+&nbsp;  return 0;
+
+}
+
+kết quả:  banana
+
+&nbsp;              apple
+
+&nbsp;              orange
+
+
+
++) Vòng lặp Do-While
+
+\- Vòng lặp do-while lặp cũng giống như vòng lặp while thông thường, nhưng mã bên trong vòng lặp chạy trước, sau đó kiểm tra điều kiện.
+
+\- Điều này có nghĩa là vòng lặp do-while hữu ích khi bạn muốn đảm bảo mã bên trong vòng lặp chạy ít nhất một lần.
+
+Chúng ta có thể lấy ví dụ mã đầu tiên trên trang này để chứng minh cách while hoạt động của vòng lặp thông thường (lăn xúc xắc cho đến khi bạn nhận được số 6) và đơn giản hóa nó bằng cách sử dụng vòng lặp do-while như sau:
+
+
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+import random
+
+count = 0
+
+while True: 
+
+&nbsp; dice = random.randint(1,6)
+
+&nbsp; print(dice)
+
+&nbsp; count += 1     #hoặc count = count + 1
+
+&nbsp; if dice == 6:
+
+&nbsp;  break
+
+print("You got 6!")
+
+print("You rolled", count, "times")
+
+kết quả:  #run nhiều lần until trúng số 6 thì nó in ra là You got 6!  tiếp theo You rolled {số lần quay đươc sau khi ra số 6} times
+
+
+
+\#Đối với JavaScript:
+
+let dice;
+
+let count = 0;
+
+do {
+
+&nbsp; dice = Math.ceil(Math.random()\*6);
+
+&nbsp; console.log(dice);
+
+&nbsp; count += 1     #hoặc count = count + 1
+
+} while (dice != 6);
+
+console.log("You got 6!");
+
+console.log("You rolled", count, "times");
+
+kết quả:  #run nhiều lần until trúng số 6 thì nó in ra là You got 6!  tiếp theo You rolled {số lần quay đươc sau khi ra số 6} times
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;     java.util.Random random = new
+
+java.util.Random();
+
+&nbsp;     int dice;
+
+&nbsp;     int count = 0;
+
+&nbsp;     do {
+
+&nbsp;       dice = random.nextInt(6) + 1;
+
+&nbsp;       System.out.println(dice);
+
+&nbsp;       count ++;
+
+&nbsp;    } while (dice != 6);
+
+&nbsp;    System.out.println("You got 6!");
+
+&nbsp;    System.out.println("You rolled" + count + "times");
+
+&nbsp; }
+
+}
+
+kết quả:  #run nhiều lần until trúng số 6 thì nó in ra là You got 6!  tiếp theo You rolled {số lần quay đươc sau khi ra số 6} times
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+\#include <ctime>
+
+\#include <cstdlib>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  srand(time(nullptr));
+
+&nbsp;  int dice;
+
+&nbsp;  int count = 0;
+
+&nbsp;  do {
+
+&nbsp;    dice = rand() % 6 + 1;
+
+&nbsp;     cout << to\_string(dice) + "\\n";
+
+&nbsp;     count ++;
+
+&nbsp;  } while (dice != 6);
+
+&nbsp;   cout << "You got 6!\\n";
+
+&nbsp;   cout << "You rolled " + to\_string(count) + " times\\n";
+
+&nbsp;    return 0;
+
+}
+
+kết quả:   #run nhiều lần until trúng số 6 thì nó in ra là You got 6!  tiếp theo You rolled {số lần quay đươc sau khi ra số 6} times
+
+
+
+LƯU Ý: Python thực sự không có vòng lặp do-while, nhưng bạn có thể mô phỏng nó như trong ví dụ mã ở trên, sử dụng vòng lặp while với if để thoát khỏi vòng lặp khi tổng số xúc xắc là 6.
+
+
+
++) Vòng lặp lồng nhau
+
+\- Vòng lặp lồng nhau là vòng lặp bên trong một vòng lặp khác.
+
+Đây là cách chúng ta có thể sử dụng vòng lặp lồng nhau (vòng lặp while bên trong vòng lặp for) để tính số lần tung trung bình cần thiết để đạt được số 6:
+
+
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+import random
+
+numExperiments = 1000
+
+totalRolls = 0
+
+for i in range(numExperiments):
+
+&nbsp; count = 0
+
+&nbsp; while True: 
+
+&nbsp;  dice = random.randint(1,6)
+
+&nbsp;  count += 1
+
+&nbsp;  if dice == 6:
+
+&nbsp;   break
+
+&nbsp; totalRolls += count
+
+print("Doing", str(numExperiments) + " experiments")
+
+print("Average number of rolls to get 6 is " + str(totalRolls/numExperiments))
+
+kết quả:  #run nhiều lần until trúng số 6 thì nó in ra là Doing 1000 experiments tiếp theo Average number of rolls to get 6 is (con số ngẫu nhiên trung bình để ra được số 6)
+
+
+
+\#Đối với JavaScript:
+
+let numExperiments = 1000;
+
+let totalRolls = 0;
+
+for (let i = 0; i < numExperiments; i++) {
+
+&nbsp; let count = 0;
+
+&nbsp;while (true) {
+
+&nbsp;    let dice = Math.floor(Math.random() \* 6) + 1;
+
+&nbsp;    count++;
+
+&nbsp;    if (dice === 6) {
+
+&nbsp;       break;
+
+&nbsp;    }
+
+&nbsp;  }
+
+&nbsp;  totalRolls += count;
+
+}
+
+console.log("Doing " + numExperiments + " experiments");
+
+console.log("Average number of rolls  to get 6 is " + totalRolls/numExperiments);
+
+kết quả:  #run nhiều lần until trúng số 6 thì nó in ra là Doing 1000 experiments tiếp theo Average number of rolls to get 6 is (con số ngẫu nhiên trung bình để ra được số 6)
+
+
+
+\#Đối với Java:
+
+import java.util.Random;
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;    Random random = new Random();
+
+&nbsp;    int numExperiments = 1000;
+
+&nbsp;    int totalRolls = 0;
+
+&nbsp;    for (int i = 0; i < numExperiments; i++) {
+
+&nbsp;       int count = 0;
+
+&nbsp;       while (true) {
+
+&nbsp;          int dice = random.nextInt(6) + 1;    //1 to 6
+
+&nbsp;          count ++;
+
+&nbsp;          if (dice == 6) {
+
+&nbsp;               break;
+
+&nbsp;           }
+
+&nbsp;        }
+
+&nbsp;        totalRolls += count;
+
+&nbsp;    }
+
+&nbsp;    System.out.println("Doing" + numExperiments + " experiments");
+
+&nbsp;       double average = (double) totalRolls / numExperiments;
+
+&nbsp;    System.out.println("Average number of rolls to get 6 is " + average);
+
+&nbsp; }
+
+}
+
+kết quả:   #run nhiều lần until trúng số 6 thì nó in ra là Doing 1000 experiments tiếp theo Average number of rolls to get 6 is (con số ngẫu nhiên trung bình để ra được số 6)
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+\#include <cstdlib>
+
+\#include <ctime>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  srand(time(nullptr));  //Seed the random generator
+
+&nbsp;  int numExperiments = 1000;
+
+&nbsp;  int totalRolls = 0;
+
+&nbsp;  for (int i = 0; i < numExperiments; i++) {
+
+&nbsp;      int count = 0; 
+
+&nbsp;      while (true) {
+
+&nbsp;          int dice = rand() % 6 + 1;  //1 tp 6
+
+&nbsp;          count++;
+
+&nbsp;          if (dice ==6) {
+
+&nbsp;            break;
+
+&nbsp;         }
+
+&nbsp;       }
+
+&nbsp;       totalRolls += count;
+
+&nbsp;    }
+
+&nbsp;    cout << "Doing " + to\_string(numExperiments) + " experiments\\n";
+
+&nbsp;       double average = static\_cast<double> (totalRolls) / numExperiments;
+
+&nbsp;     cout << "Average number of rolls to get 6 is " + to\_string(average) + "\\n";
+
+&nbsp;     return 0;
+
+}
+
+kết quả:   #run nhiều lần until trúng số 6 thì nó in ra là Doing 1000 experiments tiếp theo Average number of rolls to get 6 is (con số ngẫu nhiên trung bình để ra được số 6)
+
+
+
+LƯU Ý: cách  break  sử dụng câu lệnh để thoát khỏi vòng lặp bên trong khi tung được số 6, nhưng vòng lặp bên ngoài vẫn tiếp tục chạy.
+
+
+
+\*\*\* FUNCTIONS IN PROGRAMMING(Các hàm trong lập trình) \*\*\*
+
+\- Các hàm được sử dụng để cấu trúc mã của bạn theo cách tốt hơn, giúp mã của bạn dễ đọc và dễ sử dụng hơn.
+
+\- Hàm cho phép sử dụng lại cùng một mã nhiều lần, đây là một lợi ích rất lớn.
+
+
+
++) Hàm là gì?
+
+\- Mỗi hàm chứa một đoạn mã thực hiện một nhiệm vụ cụ thể.
+
+\- Một hàm lấy một số dữ liệu làm đầu vào, mã bên trong hàm sẽ xử lý dữ liệu đó và sau đó trả về kết quả.
+
+Dưới dây là mã Python trông như thế nào đối với hàm   convertToCelsius    :
+
+&nbsp;  def convertToCelsius (fahrenheit):
+
+&nbsp;      celsius = (fahrenheit - 32) \* 5 / 9
+
+&nbsp;       return celsius
+
+==> Hàm trên lấy nhiệt độ theo độ F làm đầu vào, chuyển đổi thành độ C và trả về giá trị độ C làm đầu ra.
+
+
+
+LƯU Ý:  Các hàm có thể có nhiều hình dạng và dạng khác nhau. Ví dụ, đầu vào và trả về là tùy chọn, nhưng các hàm như được giải thích ở đây là cách chúng thường xuất hiện và cách chúng ta thường nghĩ về chúng.
+
+
+
++) Khi nào tôi nên sử dụng một hàm?
+
+\- Nếu một phần trong chương trình của bạn thực hiện một nhiệm vụ cụ thể, bạn nên tạo một hàm cho nhiệm vụ đó.
+
+\- Việc tạo một hàm đặc biệt hữu ích nếu bạn cần chạy đoạn mã đó nhiều lần và từ nhiều phần khác nhau của chương trình.
+
+
+
++) Tạo một hàm
+
+\- Trước khi sử dụng một hàm, bạn cần phải tạo hàm đó.
+
+Công thức để tạo một hàm:
+
+1\.  Đặt tên cho hàm.
+
+2\.  Xác định đầu vào.
+
+3\.  Viết mã bên trong hàm, những gì bạn muốn hàm thực hiện.
+
+4\.  Xác định giá trị trả về.
+
+
+
+\- Việc tạo hàm của chúng ta   convertToCelsius   trông như thế này:
+
+\#Đối với Python:
+
+def converToCelsius (fahrenheit):
+
+&nbsp; celsius =(fahrenheit - 32) \* 5 / 9
+
+&nbsp; return celsius
+
+print(convertToCelsius(100))
+
+kết quả:  37.77777777777778
+
+
+
+\#Đối với JavaScript:
+
+function convertToCelsius(fahrenheit) {
+
+&nbsp;  const celsius = (fahrenheit - 32) \* 5 / 9;
+
+&nbsp;  return celsius;
+
+}
+
+console.log(convertToCelsius(100));
+
+kết quả:  37.77777777777778
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static double convertToCelsius(double fahrenheit) {
+
+&nbsp;   double celsius = (fahrenheit - 32) \* 5.0 / 9.0;
+
+&nbsp;   return celsius;
+
+&nbsp; }
+
+public static void main(String\[] args) {
+
+&nbsp;  System.out.println(convertToCelsius(100));
+
+&nbsp;}
+
+}
+
+kết quả:  37.77777777777778
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+double convertToCelsius(double fahrenheit) {
+
+&nbsp;  double celsius = (fahrenheit - 32) \* 5.0 /9.0;
+
+&nbsp;  return celsius;
+
+&nbsp; }
+
+int main() {
+
+&nbsp; cout << to\_string(convertToCelsius(100));
+
+&nbsp; return 0;
+
+}
+
+kết quả:  37.777778
+
+
+
++) Gọi một hàm
+
+\- Để gọi một hàm, bạn viết tên của hàm đó cùng với dữ liệu đầu vào và điều đó sẽ khiến hàm chạy.
+
+\- Sau khi tạo hàm   convertToCelsius     , chúng ta có thể gọi nó, chuyển đổi 100°F sang °C như thế này:
+
+
+
+VÍ DỤ: 
+
+\#Đối với Python:
+
+def convertToCelsius(fahrenheit):
+
+&nbsp; celsius = (fahrenheit - 32) \* 5 / 9
+
+&nbsp; return celsius
+
+print(convertToCelsius(100))
+
+kết quả:  37.77777777777778
+
+
+
+\#Đối với JavaScript:
+
+function convertToCelsius(fahrenheit) {
+
+&nbsp; const celsius = (fahrenheit - 32) \* 5 / 9;
+
+&nbsp; return celsius;
+
+}
+
+console.log(convertToCelsius(100));
+
+kết quả: 37.77777777777778
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static double convertToCelsius(double fahrenheit) {
+
+&nbsp;    double celsius = (fahrenheit - 32) \* 5.0 / 9.0;
+
+&nbsp;     return celsius;
+
+&nbsp; }
+
+public static void main(String\[] args) {
+
+&nbsp; System.out.println(convertToCelsius(100));
+
+&nbsp;}
+
+}
+
+kết quả:  37.77777777777778
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+double convertToCelsius(double fahrenheit) {
+
+&nbsp;    double celsius = (fahrenheit - 32) \* 5.0 / 9.0;
+
+&nbsp;    return celsius; 
+
+}
+
+int main() {
+
+cout << to\_string(convertToCelsius(100)) + "\\n" ;
+
+return 0;
+
+}
+
+kết quả:  37.777778
+
+
+
+\- Bây giờ chúng ta đã tạo xong hàm    convertToCelsius    , chúng ta có thể gọi hàm đó nhiều lần cho mỗi nhiệt độ tính theo độ F mà chúng ta muốn chuyển đổi.
+
+\#Đối với Python:
+
+def convertToCelsius(fahrenheit):
+
+&nbsp; celsius = (fahrenheit - 32) \* 5 / 9
+
+&nbsp; return celsius
+
+print("Fahrenheit value 0, 20, 40, 60, 80, 100")
+
+print("converted to Celsius: \\n")
+
+
+
+print(convertToCelsius(0))
+
+print(convertToCelsius(20))
+
+print(convertToCelsius(40))
+
+print(convertToCelsius(60))
+
+print(convertToCelsius(80))
+
+print(convertToCelsius(100))
+
+kết quả:  
+
+Fahrenheit value 0, 20, 40, 60, 80, 100
+
+converted to Celsius: 
+
+
+
+-17.77777777777778
+
+-6.666666666666667
+
+4.444444444444445
+
+15.555555555555555
+
+26.666666666666668
+
+37.77777777777778
+
+
+
+\#Đối với JavaScript: 
+
+function convertToCelsius(farenheit) {
+
+&nbsp; const celsius = (fahrenheit - 32) \* 5/ 9;
+
+&nbsp; return celsius;
+
+}
+
+console.log("Fahrenheit value 0, 20, 40, 60, 80, 100");
+
+console.log("converted to celsius: \\n");
+
+
+
+console.log(convertToCelsius(0));
+
+console.log(convertToCelsius(20));
+
+console.log(convertToCelsius(40));
+
+console.log(convertToCelsius(60));
+
+console.log(convertToCelsius(80));
+
+console.log(convertToCelsius(100));
+
+kết quả:  
+
+Fahrenheit value 0, 20, 40, 60, 80, 100
+
+converted to celsius: 
+
+
+
+-17.77777777777778
+
+-6.666666666666667
+
+4.444444444444445
+
+15.555555555555555
+
+26.666666666666668
+
+37.77777777777778
+
+
+
+\#Đối với Java: 
+
+public class Main {
+
+&nbsp; public static double convertToCelsius(double fahrenheit) {
+
+&nbsp;  double celsius = (fahrenheit - 32) \* 5.0 / 9.0;
+
+&nbsp;  return celsius;
+
+}
+
+public static void main(String\[] args) {
+
+&nbsp; System.out.println("Fahrenheit value 0, 20, 40, 60, 80, 100");
+
+&nbsp; System.out.println("converted to celsius: \\n");
+
+&nbsp; 
+
+&nbsp; System.out.println(convertToCelsius(0));
+
+&nbsp; System.out.println(convertToCelsius(20));
+
+&nbsp; System.out.println(convertToCelsius(40));
+
+&nbsp; System.out.println(convertToCelsius(60));
+
+&nbsp; System.out.println(convertToCelsius(80));
+
+&nbsp; System.out.println(convertToCelsius(100));
+
+&nbsp;}
+
+}
+
+kết quả:  
+
+Fahrenheit value 0, 20, 40, 60, 80, 100
+
+converted to celsius: 
+
+
+
+-17.77777777777778
+
+-6.666666666666667
+
+4.444444444444445
+
+15.555555555555555
+
+26.666666666666668
+
+37.77777777777778
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+double convertToCelsius(double fahrenheit) {
+
+&nbsp; double celsius = (fahrenheit - 32) \* 5.0 / 9.0;
+
+&nbsp; return celsius;
+
+}
+
+int main() {
+
+&nbsp; cout << "Fahrenheit values 0, 20, 40, 60, 80,100 \\n";
+
+&nbsp; cout << "converted to celsius: \\n\\n";
+
+&nbsp;
+
+
+
+cout << to\_string(convertToCelsius(0)) + "\\n" ;
+
+cout  << to\_string(convertToCelsius(20)) + "\\n";
+
+cout  << to\_string(convertToCelsius(40)) + "\\n";
+
+cout  << to\_string(convertToCelsius(60)) + "\\n";
+
+cout  << to\_string(convertToCelsius(80)) + "\\n";
+
+cout  << to\_string(convertToCelsius(100)) + "\\n";
+
+&nbsp;  return 0;
+
+}
+
+kết quả:  
+
+Fahrenheit values 0, 20, 40, 60, 80,100 
+
+converted to celsius: 
+
+
+
+-17.777778
+
+-6.666667
+
+4.444444
+
+15.555556
+
+26.666667
+
+37.777778
+
+
+
++) Lợi ích của việc sử dụng hàm
+
+\- Bạn càng lập trình nhiều và chương trình của bạn càng dài thì lợi ích từ việc sử dụng hàm càng trở nên rõ ràng hơn.
+
+\- Chúng ta có thể nhận được nhiều lợi ích từ việc gói mã thực hiện một tác vụ cụ thể vào một hàm.
+
+\- Khả năng tái sử dụng: Viết mã một lần và tái sử dụng nhiều lần tùy thích, từ các phần khác nhau của chương trình. Điều này giúp tiết kiệm thời gian và công sức, đồng thời tránh được sự lặp lại.
+
+\- Chương trình đơn giản hơn: Các hàm giúp chia nhỏ các vấn đề phức tạp thành các phần nhỏ hơn, dễ quản lý hơn. Cách giải quyết vấn đề này được gọi là chia để trị.
+
+\- Khả năng đọc: Tạo các hàm cho các tác vụ, với tên mô tả chức năng của hàm, giúp việc đọc mã dễ hiểu hơn.
+
+
+
+Có thể dể dàng hiểu được dòng mã này thực hiện chức năng gì:  convertToCelsius(60)
+
+hơn thế này:   (60 - 32) \* 5 / 9
+
+
+
+\- Sửa lỗi: Nếu có lỗi trong code bên trong hàm, chúng ta chỉ cần thay đổi code ở một chỗ, do đó code trở nên dễ bảo trì hơn. Mặt khác, nếu không sử dụng hàm, code có lỗi có thể sẽ được lặp lại nhiều lần ở nhiều chỗ, khiến lỗi khó sửa hơn.
+
+\- Hợp tác: Mọi người có thể làm việc cùng nhau dễ dàng hơn khi chia vấn đề thành các hàm có thể viết riêng. Các hàm tạo ra ranh giới rõ ràng giữa các phần của chương trình.
+
+\- Kiểm tra: Các chức năng có thể được kiểm tra độc lập để đảm bảo chúng hoạt động chính xác.
+
+\- Khả năng mở rộng: Các hàm giúp mở rộng và thêm các tính năng mới vào chương trình của bạn dễ dàng hơn.
+
+\- Trừu tượng hóa(Abstraction): Cho phép bạn ẩn các chi tiết phức tạp và tập trung vào chức năng của hàm thay vì cách thức hoạt động.
+
+
+
+\*\*\* SCOPE IN PROGRAMMING(Phạm vi trong lập trình) \*\*\* 
+
++) Scope là gì?
+
+\- Phạm vi xác định nơi các biến có thể được truy cập hoặc sửa đổi trong chương trình của bạn. Nó xác định khả năng hiển thị và thời gian tồn tại của các biến - nói cách khác, phần nào trong chương trình của bạn có thể "nhìn thấy" và sử dụng một biến cụ thể.
+
++) Việc hiểu phạm vi rất quan trọng vì:
+
+&nbsp;   - Nó giúp ngăn ngừa xung đột đặt tên giữa các biến.
+
+&nbsp;   - Nó giúp quản lý bộ nhớ bằng cách dọn dẹp các biến không còn cần thiết.
+
+&nbsp;   - Nó cung cấp bảo mật bằng cách hạn chế quyền truy cập vào các biến.
+
+
+
++) Các loại phạm vi
+
+&nbsp; - Trong lập trình có ba loại phạm vi chính:
+
+1\.  Phạm vi toàn cầu
+
+&nbsp; - Các biến được khai báo bên ngoài bất kỳ hàm nào đều có phạm vi toàn cục. Các biến này có thể được truy cập từ bất kỳ đâu trong chương trình của bạn.
+
+2\.  Phạm vi địa phương
+
+&nbsp; - Các biến được khai báo bên trong một hàm có phạm vi cục bộ. Các biến này chỉ có thể được truy cập trong hàm nơi chúng được khai báo.
+
+3\.  Phạm vi khối
+
+&nbsp; - Các biến được khai báo bên trong một khối (như vòng lặp hoặc câu lệnh if) có phạm vi khối. Các biến này chỉ có thể được truy cập trong khối mã cụ thể đó. Không phải tất cả các ngôn ngữ lập trình đều hỗ trợ phạm vi khối.
+
+
+
++) Phạm vi toàn cầu (Global Scope)
+
+\- Các biến được khai báo bên ngoài bất kì hàm nào đều có phạm vi toàn cục.
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+message - "Hello, World"
+
+def greet():
+
+&nbsp; print(message)
+
+greet()
+
+kết quả:   Hello, World
+
+
+
+\#Đối với JavaScript:
+
+let message = "Hello, World"    #let + tên biến   #dùng để đặt tên biến trong JavaScript
+
+function greet() {                     #def trong JavaScript dùng là function
+
+&nbsp; console.log(message);
+
+}
+
+greet();
+
+kết quả:  Hello, World
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; static String message = "Hello, World";      #static String + tên biến    #dùng để đặt tên biến cho Java
+
+&nbsp; public static void greet() {                            #public static void + tên hàm  #dùng để đặt tên hàm cho Java
+
+&nbsp;   System.out.println(message);
+
+}
+
+public static void main(String\[] args) {
+
+&nbsp;  greet();
+
+&nbsp;}
+
+}
+
+kết quả:   Hello, World
+
+
+
+\#Đối với C++:
+
+\#include <iostream>      #thư viện này dùng để nhập và xuất dữ liệu
+
+using namespace std;
+
+string message = "Hello, World";         #string + tên biến  #dùng để đặt tên biến cho C++
+
+void greet() {                                         #void + tên hàm    #dùng để đặt tên hàm cho C++
+
+&nbsp;  cout << message;
+
+}
+
+int main() {
+
+&nbsp; greet();
+
+&nbsp; return 0;
+
+}
+
+kết quả:  Hello, World
+
+
+
++) Phạm vi địa phương (Local Scope)
+
+\- Các biến được khai báo bên trong một hàm có phạm vi cục bộ.
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với Python:
+
+def calculate\_sum():
+
+&nbsp; result = 10 + 20
+
+&nbsp; print(result)
+
+calculate\_sum()
+
+print(result)
+
+kết quả:   30
+
+Traceback (most recent call last):
+
+&nbsp; File "./prog.py", line 5, in <module>
+
+NameError: name 'result' is not defined
+
+
+
+\#Đối với JavaScript:
+
+function calculate\_sum() {        #def trong JavaScript dùng là function
+
+&nbsp; let result = 10 + 20;                 #let + tên biến  #dùng để đặt tên biến cho JavaScript
+
+&nbsp;  console.log(result);
+
+}
+
+calculate\_sum();
+
+console.log(result);
+
+kết quả: prog.js:6:1 ReferenceError: result is not defined
+
+Stack:
+
+&nbsp; @prog.js:6:1 
+
+
+
+\#Đối Java:
+
+public class Main {
+
+&nbsp; public static void calculate\_sum() {       #public static void + tên hàm  #dùng để đặt tên hàm cho Java
+
+&nbsp;   int result = 10 + 20;                            #int + tên biến   #dùng để đặt tên cho Java
+
+&nbsp;    System.out.println(result);
+
+}
+
+public static void main(String\[] args) {
+
+&nbsp;calculate\_sum();
+
+&nbsp;System.out.println(result);
+
+&nbsp;}
+
+}
+
+kết quả:  Main.java:9: error: cannot find symbol
+
+&nbsp;   System.out.println(result);
+
+&nbsp;                      ^
+
+&nbsp; symbol:   variable result
+
+&nbsp; location: class Main
+
+1 error
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+void calculate\_sum() {
+
+&nbsp; int result = 10 + 20;
+
+&nbsp; cout << result << endl;
+
+}
+
+int main() {
+
+&nbsp; calculate\_sum();
+
+&nbsp; cout << result;
+
+return 0;
+
+}
+
+kết quả:  prog.cpp: In function ‘int main()’:
+
+prog.cpp:9:11: error: ‘result’ was not declared in this scope
+
+&nbsp;   9 |   cout << result;
+
+&nbsp;     |           ^~~~~~
+
+
+
++) Phạm vi khối (Block Scope)
+
+\- Các biến được khai báo bên trong một khối (như vòng lặp hoặc câu lệnh if) có thể có phạm vi khối (tùy thuộc vào ngôn ngữ lập trình).
+
+\- Dưới đây là một số mã trong các ngôn ngữ lập trình khác nhau.
+
+\#Đối với JavaScript:
+
+if (true) {
+
+&nbsp; let x = 10;
+
+&nbsp; console.log(x);
+
+}
+
+console.log(x);
+
+kết quả:  prog.js:5:1 ReferenceError: x is not defined
+
+Stack:
+
+&nbsp; @prog.js:5:1
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;  if (true) {
+
+&nbsp;   int x = 10;                    #int + tên biến   #dùng để khai báo tên biến trong Java                                 
+
+&nbsp;   System.out.println(x);
+
+} 
+
+System.out.println(x);
+
+&nbsp;}
+
+}
+
+kết quả:  Main.java:7: error: cannot find symbol
+
+&nbsp;   System.out.println(x);
+
+&nbsp;                      ^
+
+&nbsp; symbol:   variable x
+
+&nbsp; location: class Main
+
+1 error
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {                 
+
+&nbsp; if (true) {
+
+&nbsp;    int x = 10;            #int + tên biến  #dùng để khai báo biến trong C++
+
+&nbsp; cout << x << endl;
+
+&nbsp;}
+
+&nbsp;cout << x;
+
+&nbsp;return 0;
+
+}
+
+kết quả:  prog.cpp: In function ‘int main()’:
+
+prog.cpp:8:10: error: ‘x’ was not declared in this scope
+
+&nbsp;   8 |  cout << x;
+
+&nbsp;     |          ^
+
+
+
++) Quy tắc phạm vi trong các ngôn ngữ khác nhau
+
+\#Python  
+
+&nbsp;- Biến toàn cục có thể được truy cập từ bất kỳ hàm nào
+
+&nbsp;- Để sửa đổi một biến toàn cục bên trong một hàm, hãy sử dụng từ khóa   global
+
+&nbsp;- Các biến được khai báo bên trong một hàm là biến cục bộ của hàm đó
+
+&nbsp;- Python có phạm vi khối hạn chế (chỉ trong một số trường hợp nhất định như hiểu danh sách)
+
+
+
+\#JavaScript
+
+&nbsp;- Các biến được khai báo với phạm vi hàm   var
+
+&nbsp;- Các biến được khai báo với  let  và  const  có phạm vi khối
+
+&nbsp;- Các biến được khai báo mà không có  var  ,  let  , hoặc  const  trở thành toàn cục
+
+&nbsp;- Biến toàn cục là thuộc tính của đối tượng toàn cục ( trong trình duyệt window)
+
+\#Java
+
+&nbsp;- Biến cấp lớp (trường tĩnh)(static fields) hoạt động như biến toàn cục trong lớp
+
+&nbsp;- Các biến thể hiện có thể truy cập được trong toàn bộ thể hiện của lớp
+
+&nbsp;- Biến cục bộ chỉ có thể truy cập được trong phương thức khai báo của chúng
+
+&nbsp;- Biến có phạm vi khối chỉ có thể truy cập được trong khối khai báo của chúng
+
+&nbsp;- Biến phải được khai báo trước khi sử dụng
+
+\#C++
+
+&nbsp;- Biến toàn cục có thể truy cập được trong toàn bộ chương trình
+
+&nbsp;- Các biến được khai báo bên ngoài tất cả các hàm có phạm vi toàn cục
+
+&nbsp;- Biến cục bộ chỉ có thể truy cập được trong hàm khai báo của chúng
+
+&nbsp;- Biến có phạm vi khối chỉ có thể truy cập được trong khối khai báo của chúng
+
+&nbsp;- Biến tĩnh giữ nguyên giá trị giữa các lần gọi hàm
+
+
+
++) Thực hành tốt nhất
+
+&nbsp;- Giảm thiểu việc sử dụng các biến toàn cục
+
+&nbsp;- Giữ các biến trong phạm vi nhỏ nhất có thể
+
+&nbsp;- Sử dụng tên biến rõ ràng và mô tả
+
+&nbsp;- Hãy lưu ý đến sự khác biệt về phạm vi giữa các ngôn ngữ lập trình
+
+LƯU Ý: Hiểu về phạm vi giúp tránh xung đột đặt tên và giúp mã của bạn dễ bảo trì hơn.
+
+
+
+\*\*\* DATA TYPES IN PROGRAMMING(Kiểu dữ liệu trong lập trình) \*\*\*
+
+\- Kiểu dữ liệu là loại dữ liệu mà một biến có, chẳng hạn như văn bản hay số?
+
+\- Kiểu dữ liệu mà chúng ta đặt cho biến sẽ ảnh hưởng đến những gì chúng ta có thể làm với biến đó.
+
+\- Ví dụ, nếu chúng ta có hai biến có kiểu dữ liệu số, với các giá trị 3 và 4, chúng ta có thể sử dụng toán tử    +     để cộng chúng lại với nhau và đáp án là 7.
+
+
+
+\#Đối với Python:
+
+a = 3 
+
+b = 4
+
+print(a+b)
+
+kết quả:  7
+
+&nbsp;
+
+\#Đối vớI JavaScript:
+
+const a =  3;
+
+const b = 4;
+
+console.log(a+b);
+
+kết quả:  7
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;    int a = 3;                                                  #Dạng int dùng cho giá trị là con số
+
+&nbsp;    int b = 4;                                                  #Dạng int dùng cho giá trị là con số
+
+&nbsp;    System.out.println(a + b);
+
+&nbsp; }
+
+}
+
+kết quả:  7
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  int a = 3;                      #Dạng int dùng cho giá trị là con số
+
+&nbsp;  int b = 4;                      #Dạng int dùng cho giá trị là con số
+
+&nbsp;  cout << a + b;
+
+&nbsp;  return 0;
+
+}
+
+kết quả:  7
+
+
+
+\- Tuy nhiên nếu chúng ta lưu trữ hai giá trị dưới dạng kiểu dữ liệu chuỗi văn bản, dưới dạng "3"và "4", chúng ta sẽ nhận được "34"kết quả khi sử dụng toán tử     +      :
+
+LƯU Ý: Chỉ lưu trữ giá trị dạng kiểu dữ liệu chuỗi văn bản chỉ khi dùng toán tử   +     , còn dùng các toán tử khác sẽ bị lỗi.
+
+\#Đối với Python:
+
+a = "3"
+
+b = "4"
+
+print(a + b)
+
+kết quả:   34
+
+
+
+\#Đối với JavaScript:
+
+const a = "3";
+
+const b = "4";
+
+console.log(a + b);
+
+kết quả:  34
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;   String a = "3";                                          #Dạng string dùng cho giá trị là chuỗi văn bản
+
+&nbsp;   String b = "4";                                          #Dạng string dùng cho giá trị là chuỗi văn bản
+
+&nbsp;   System.out.println(a + b);
+
+&nbsp; }
+
+}
+
+kết quả:  34
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; int a = "3";                         #Dạng string dùng cho giá trị là chuỗi văn bản
+
+&nbsp; int b = "4";                         #Dạng string dùng cho giá trị là chuỗi văn bản
+
+&nbsp; cout << a + b;
+
+&nbsp; return 0;
+
+}
+
+kết quả:  34
+
+
+
++) Các kiểu dữ liệu có sẵn phụ thuộc vào ngôn ngữ lập trình bạn đang sử dụng, nhưng các kiểu dữ liệu phổ biến nhất là:
+
+&nbsp;      - Chuỗi(văn bản) (string)
+
+&nbsp;      - Số nguyên (int) (whole number)
+
+&nbsp;      - Float(số thập phân) (decimal number)
+
+&nbsp;      - Boolean(đúng hoặc sai) (true or false)
+
+
+
+LƯU Ý: Trong Python và JavaScript, chúng ta không chỉ định kiểu dữ liệu khi biến được tạo vì điều đó diễn ra tự động, nhưng trong Java và C++, chúng ta cần chỉ định kiểu dữ liệu khi tạo biến.
+
+
+
++) Tìm Kiểu Dữ Liệu của Biến
+
+\- Nếu bạn có một biến và muốn tìm hiểu xem đó là kiểu dữ liệu gì, hầu hết các ngôn ngữ lập trình đều có hàm tích hợp mà bạn có thể sử dụng cho mục đích đó.
+
+\- Ví dụ mã bên dưới, chúng ta lưu trữ giá trị 3 trong một biến có tên là x, và kiểm tra xem đó là loại dữ liệu nào.
+
+
+
+\#Đối với Python:
+
+x = 3
+
+print(type(x))                      #type trong python dùng để xác định kiểu dữ liệu
+
+kết quả:   <class 'int'> 
+
+
+
+\#Đối với JavaScript:
+
+const x = 3;
+
+console.log(typeof x);         #typeof trong python dùng để xác định kiểu dữ liệu
+
+kết quả:   number
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;     int x = 3;   
+
+&nbsp;     System.out.println(((Object)x).getClass().getName());        #((Object)x).getClass().getName() dùng trong Java để xác định kiểu dữ liệu
+
+&nbsp; }
+
+}
+
+kết quả:  java.lang.Integer
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp; int x = 3;
+
+&nbsp; cout << typeid(x).name();         #typeid(x).name() trong C++ dùng để xác định kiểu dữ liệu
+
+&nbsp; return 0;
+
+}
+
+kết quả:  i
+
+
+
++)  Kiểu Dữ Liệu Chuỗi
+
+\- Chuỗi là một chuỗi ký tự.
+
+\- Trong Python và JavaScript, một chuỗi được đặt trong dấu ngoặc kép "Hello"hoặc dấu ngoặc đơn 'Hello'.
+
+\- Nhưng trong Java và C++, chuỗi phải được đặt trong dấu ngoặc kép "Hello"và chúng có kiểu dữ liệu ký tự riêng biệt, trong đó sử dụng dấu ngoặc đơn 'H'.
+
+
+
+\- VÍ DỤ đây là cách một giá trị "Hello, World!", có kiểu dữ liệu là chuỗi, được gán cho một biến message:
+
+\#Đối với Python:
+
+message = "Hello, World!"
+
+print(message)
+
+kết quả:   Hello, World!
+
+
+
+\#Đối với JavaScript:
+
+const message = "Hello, World!";
+
+console.log(message);
+
+kết quả:  Hello, World!
+
+
+
+\#Đối với Java: 
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;     String message = "Hello, World!";
+
+&nbsp;     System.out.println(message);
+
+&nbsp; }
+
+}
+
+kết quả:  Hello, World!
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string message = "Hello, World!";
+
+&nbsp; cout << message;
+
+&nbsp; return 0;
+
+}
+
+kết quả:   Hello, World!
+
+
+
+\- Đối với chuỗi toán tử     +      được sử dụng để nối hai chuỗi, hợp nhất chúng thành một.
+
+\#Đối với Python:
+
+a = "Hello "
+
+b = "World"
+
+message = a + b
+
+print(message)
+
+kết quả:   Hello World
+
+
+
+\#Đối với JavaScript:
+
+const a = "Hello ";
+
+const b = "World";
+
+message = a + b;
+
+console.log(message);
+
+kết quả:   Hello World
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;    String a = "Hello ";
+
+&nbsp;    String b = "World";
+
+&nbsp;    String message = a + b;
+
+&nbsp;    System.out.println(message);
+
+&nbsp; }
+
+}
+
+kết quả:   Hello World
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  string a = "Hello ";
+
+&nbsp;  string b = "World";
+
+&nbsp;  string message = a + b;
+
+&nbsp;  cout << message;
+
+&nbsp;  return 0;
+
+}
+
+kết quả:    Hello World
+
+
+
++) Kiểu Dữ Liệu Số Nguyên
+
+\- Số nguyên là một số nguyên như 1, -3, 200, v.v.
+
+\- VÍ DỤ đây là cách một giá trị 7, kiểu dữ liệu số nguyên,  được gán cho một biến a:
+
+
+
+\#Đối với Python:
+
+&nbsp;a = 7
+
+print(a)
+
+kết quả:   7
+
+
+
+\#Đối với JavaScript:
+
+const a = 7;
+
+console.log(a);
+
+kết quả: 
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;   int a = 7;
+
+&nbsp;   System.out.println(a);
+
+&nbsp; }
+
+}
+
+kết quả:   7
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp; int a = 7;
+
+&nbsp; cout << a;
+
+&nbsp; return 0;
+
+}
+
+kết quả:   7
+
+
+
+\- Khi sử lý số nguyên, toán tử    +      được sử dụng để cộng hai số nguyên với nhau theo phương pháp toán học:
+
+\#Đối với Python:
+
+a = 3
+
+b = 4
+
+print(a + b)
+
+kết quả:   7
+
+
+
+\#Đối với JavaScript:
+
+const a = 3;
+
+const b = 4;
+
+console.log(a+b);
+
+kết quả:   7
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;    int a = 3;
+
+&nbsp;    int b = 4;
+
+&nbsp;    System.out.println(a+b);
+
+&nbsp; }
+
+}
+
+kết quả:   7
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  int a = 3;
+
+&nbsp;  int b = 4;
+
+&nbsp;  cout << a+b;
+
+&nbsp;  return 0;
+
+}
+
+kết quả:   7
+
+(Các phép toán khác cũng có thể được thực hiện với số nguyên, sử dụng các toán tử như  -, \*, /, %, //, v.v.)
+
+
+
++) Kiểu Dữ Liệu Float
+
+\- Số float là số thập phân, như 3.14, -0.0001, 2.6364, v.v..
+
+\- Ví dụ đây là cách một giá trị 3.14, kiểu dữ liệu float, được gán cho một biến pi:
+
+
+
+\#Đối với Python:
+
+pi = 3.14
+
+print(pi)
+
+kết quả:   3.14
+
+
+
+\#Đối với JavaScript:
+
+const pi = 3.14;
+
+console.log(pi);
+
+kết quả:   3.14
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;     float pi = 3.14f;
+
+&nbsp;     System.out.println(pi);
+
+&nbsp;}
+
+}
+
+kết quả:  3.14
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  float pi = 3.14;
+
+&nbsp;  cout << pi;
+
+&nbsp;  return 0;
+
+}
+
+kết quả:    3.14
+
+(Các phép toán tương tự có thể được thực hiện với số thực như với kiểu dữ liệu số nguyên, bằng cách sử dụng các toán tử như -, \*, /, +,  v.v.)
+
+
+
++) Kiểu dữ liệu Boolean
+
+\- Boolean là kiểu dữ liệu chỉ có thể có hai giá trị:  True  hoặc  False    .
+
+\- "Boolean" được viết hoa chữ "B" vì nó được đặt theo tên của một người: George Boole.
+
+\- Ví dụ đây là cách một giá trị kiểu dữ liệu Boolean True  được gán cho một biến a.
+
+
+
+\#Đối với Python:
+
+a = True
+
+print(a)
+
+kết quả:   True
+
+
+
+\#Đối với JavaScript:
+
+const a = true;
+
+console.log(a);
+
+kết quả:   True
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;  boolean a = true;
+
+&nbsp;  System.out.println(a);
+
+&nbsp; }
+
+}
+
+kết quả:    true
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp; bool a = true;
+
+&nbsp; cout << a;
+
+&nbsp; return 0;
+
+}
+
+kết quả:   1             #Số 1 hiểu là True, số 0 hiểu là False
+
+
+
+\- Giá trị Boolean là giá trị chúng ta nhận được khi so sánh hai giá trị bằng toán tử so sánh như sau:
+
+\#Đối với Python:
+
+a = 5
+
+b = 3
+
+aIsBigger = a > b                    #aIsBigger chỉ là tên biến cho toán tử so sánh 
+
+print(aIsBigger)
+
+kết quả:   True
+
+
+
+\#Đối với JavaScript:
+
+const a = 5;
+
+const b = 3;
+
+const aIsBigger = a > b;         #aIsBigger chỉ là tên biến cho toán tử so sánh 
+
+console.log(aIsBigger);
+
+kết quả:   True
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;  int a = 5;
+
+&nbsp;  int b = 3;
+
+&nbsp;  boolean aIsBigger = a > b;
+
+&nbsp;  System.out.println(aIsBigger);
+
+&nbsp;}
+
+}
+
+kết quả:   true
+
+
+
+\#Đối với C++:|
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp; int a = 5;
+
+&nbsp; int b = 3;
+
+&nbsp; bool aIsBigger = a > b;
+
+&nbsp; cout << aIsBigger;
+
+&nbsp; return 0; 
+
+}
+
+kết quả:    1           #Số 1 hiểu là True, số 0 hiểu là False trong C++
+
+(Trong những đoạn mã trên, vì a lớn hơn b, nên biến aIsBigger sẽ được gán giá trị True.)
+
+
+
++) Kiểu Dữ Liệu Đúc
+
+\- Ép kiểu là quá trình chuyển đổi giá trị từ kiểu dữ liệu này sang kiểu dữ liệu khác.
+
+\- Ví dụ, nếu chúng ta có một biến chuỗi a chứa một số "18", chúng ta phải chuyển đổi nó thành số nguyên trước khi có thể sử dụng nó trong các phép tính, như thế này:
+
+
+
+\#Đối với Python:
+
+a = "18"
+
+b = int(a)                     #có thể + - \* / với bất kì con số nào khác
+
+print(b)
+
+kết quả:   18
+
+
+
+\#Đối với JavaScript:
+
+const a = "18"
+
+const b = parseInt(a);      #có thể + - \* / với bất kì con số nào khác  ; parse + kiểu dữ liệu()   dùng cho JavaScript
+
+console.log(b);
+
+kết quả:   18
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;    String a = "18";
+
+&nbsp;    int b =  Integer.parseInt(a);    #có thể + - \* / với bất kì con số nào khác ; kiểu dữ liệu(ghi đầy đủ và viết hoa chữ cái đầu).parse + kiểu dữ liệu()   dùng cho Java
+
+&nbsp;    System.out.println(b);
+
+&nbsp;}
+
+}
+
+kết quả:   18
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp; string a =  "18";
+
+&nbsp; int b = stoi(a);          #có thể + - \* / với bất kì con số nào khác  ; stoi() là kiểu số nguyên dành cho C++
+
+&nbsp; cout << b;
+
+&nbsp;  return 0;
+
+}
+
+kết quả:   18
+
+
+
++) Không có, hoặc Null
+
+\- Chúng ta có thể gán  None  ,   hoặc  Null  , cho một biến để để chỉ ra rằng biến đó không có giá trị.
+
+\- Ví dụ đây là cách một biến có thể được gán   None     hoặc     Null
+
+
+
+\#Đối với Python:
+
+x = None
+
+print(x)
+
+print(type(x))
+
+kết quả:  None
+
+&nbsp;              <class 'NoneType'>
+
+
+
+\#Đối với JavaScript:
+
+const x = Null;
+
+console.log(x);
+
+console.log(typeof x);
+
+kết quả:    null
+
+&nbsp;               object
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(Stringơ\[] args) {
+
+&nbsp;  String s = Null;
+
+&nbsp;  System.out.println(s);
+
+&nbsp;}
+
+}
+
+kết quả:   null
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp; int\*  ptr = nullptr;
+
+&nbsp; if (ptr == nullptr) {
+
+&nbsp;    cout << "ptrr is nullptr (null)";
+
+}
+
+&nbsp; return 0;
+
+}
+
+kết quả:   ptr is nullptr (null)
+
+
+
+LƯU Ý: Trong Java, từ khóa   null    chỉ có thể được gán cho các biến có kiểu dữ liệu không nguyên thủy, như chuỗi hoặc mảng.
+
+&nbsp;              C++   không có từ khóa tương đương trực tiếp với null, hoặc None, nhưng từ khóa   nullptr     có thể được sử dụng để chỉ ra rằng con trỏ không trỏ đến đâu cả.
+
+
+
++) Giá Trị Nhị Phân và Kiểu Dữ Liệu
+
+\- Trong máy tính, tất cả dữ liệu được lưu trữ dưới dạng chuỗi 0 và 1.
+
+\-  Máy tính cần biết dữ liệu được lưu trữ để diễn giải chính xác và trình bày dữ liệu đó cho người dùng theo đúng cách.
+
+\- Ví dụ, cùng một chuỗi nhị phân  1000001  được lưu trữ trong máy tính có thể được hiểu là số 65hoặc ký tự A, tùy thuộc vào kiểu dữ liệu chúng ta chọn.
+
+(Nhấn vào 0 và 1 trong mô bên dưới để xem cách các chuỗi bit khác có thể được diễn giải thành số thập phân hoặc ký tự.)
+
+
+
+LƯU Ý: Ký tự điều khiển là các ký tự không thể in được và được hiển thị như <control>trong mô phỏng ở trên. Các ký tự như vậy được sử dụng để điều khiển máy tính, ví dụ như để báo cho máy tính "có dòng mới".
+
+Một bộ ký tự ASCII / UTF-8 đơn giản được sử dụng để diễn giải các chuỗi nhị phân trong mô phỏng ở trên, nghĩa là chúng ta chỉ sử dụng 7 bit đầu tiên hoặc 128 vị trí đầu tiên của bộ ký tự.
+
+
+
+\*\*\* OPERATORS IN PROGRAMMING(Toán tử trong lập trình) \*\*\*
+
++) Toán tử là gì?
+
+\- Toán tử là các ký hiệu hoặc từ khóa cho máy tính biết phải thực hiện thao tác nào trên các giá trị hoặc biến.
+
+\-  ví dụ dưới đây, toán tử    +    được sử dụng để cộng các số 10 và 5 với nhau:
+
+
+
+VÍ DỤ: 
+
+\#Đối với Python:
+
+print(10+5)
+
+kết quả:   15
+
+
+
+\#Đối với JavaScript:
+
+console.log(10+5);
+
+kết quả:  15
+
+
+
+\#Đối với Java:
+
+public class main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;     System.out.println(10+5);
+
+&nbsp;  }
+
+}
+
+kết quả:  15
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+cout << 10 + 5;
+
+return 0;
+
+}
+
+kết quả:  15
+
+
+
++) Các loại toán tử
+
+\- Có nhiều loại toán tử, nhưng phổ biến nhất là:
+
+1\.  Các toán tử số học ( +, -, \*, /, v.v.)
+
+2\.  Toán tử gán (=,  +=, -=, v.v.)
+
+3\.  Toán tử so sánh (==, >, <, v.v.)
+
+4\.  Toán tử logic (\&\&, ||, !, v.v.)            # ! là NOT nghĩa là đảo ngược của True và False
+
+5\.  Toán tử bitwise (\&, |, ^, ~, <<, >>,  v.v.)            # ^ là XOR nghĩa là mũ   # ~ là NOT nghĩa là đảo ngược tất cả các bit  # << là left shift nghĩa là Dịch bit sang trái, thêm 0 vào bên phải  # >> là right shift nghĩa là Dịch bit sang phải.
+
+
+
+
+
+@ Toán tử số học trong lập trình (Arithmethic Operators in Programming)
+
+\- Toán tử số học là một hoặc nhiều ký hiệu cho máy tính biết phép toán nào cần thực hiện trên các giá trị hoặc biến.
+
+\- Một số toán tử số học:  +, -, \*, /, v.v...
+
+\- Trong ví dụ dưới đây, chúng ta sử dụng toán tử    /     để chia số 27 cho 9:
+
+
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+print(27 / 9)
+
+kết quả:   3.0
+
+
+
+\#Đối với JavaScript:
+
+console.log(27 / 9);
+
+kết quả:  3
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;  System.out.println(27 / 9);
+
+&nbsp;}
+
+}
+
+kết quả:   3
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  cout << 27 / 9;
+
+&nbsp;  return 0;
+
+}
+
+kết quả:   3
+
+
+
++) Thêm chuỗi (addition of strings)
+
+\-  Toán tử cộng     +      cũng có thể được sử dụng để ghép các chuỗi văn bản lại với nhau, do đó "Hello" + " World"tạo ra chuỗi kết hợp "Hello World".
+
+
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+print("Hello " + "World!")
+
+kết quả:   Hello World!
+
+
+
+\#Đối với JavaScript:
+
+console.log("Hello " + "World!");
+
+kết quả:   Hello World!
+
+
+
+\#Đối với Java:
+
+public class Main { 
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp; System.out.println("Hello " + "World!");
+
+&nbsp; }
+
+}
+
+kết quả:   Hello World!
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <string>
+
+using namespace std;
+
+int main() {
+
+&nbsp;cout << string("Hello ") + "World!";
+
+&nbsp; return 0;
+
+}
+
+kết quả:    Hello World!
+
+
+
++) Toán tử Modulus       #nghĩa là chia lấy phần dư (%)
+
+\- Toán tử môđun    %   trả về phần dư của phép chia. Nếu chia 7 quả táo cho 3 người, mỗi người được 2 quả táo và còn lại 1 quả táo. 7 % 3là 1(phần dư).
+
+
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+print(7 % 3)
+
+kết quả:  1 
+
+
+
+\#Đối với JavaScript:
+
+console.log(7 % 3);
+
+kết quả:  1
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp; System.out.println(7 % 3);
+
+&nbsp;}
+
+}
+
+kết quả:  1
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp;  cout << 7 % 3;
+
+&nbsp;  return 0;
+
+}
+
+kết quả:   1
+
+
+
++) Toán tử lũy thừa (The Exponentiation Operator)       #toán tử mũ
+
+&nbsp;- Toán tử mũ hóa \*\*nâng toán hạng thứ nhất lên lũy thừa thứ hai, nghĩa là 2 \*\* 3giống với 2 \* 2 \* 2, bằng 8.
+
+\- Viết 2 \*\* 3 toán học trông như thế này: 2^3 = 8.
+
+
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+print(2 \*\* 3)
+
+kết quả:  8
+
+
+
+\#Đối với JavaScript:
+
+console.log(2 \*\* 3);
+
+kết quả:  8
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp; System.out.println(Math.pow(2, 3));       #pow viết tắt là power nghĩa là lũy thừa hoặc mũ   #Math.pow() trong Java là lũy thừa hoặc mũ
+
+&nbsp;}
+
+}
+
+kết quả:   8.0
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\#include <cmath>
+
+using namespace std;
+
+int main() {
+
+cout << pow(2, 3);                 #pow() trong C++ là lũy thừa hoặc mũ
+
+return 0;
+
+}
+
+kết quả:   8
+
+
+
+LƯU Ý: Toán tử mũ   \*\*   không được hỗ trợ trong Java và C++, do đó các hàm Math.pow(2, 3)     và    pow(2, 3)  được sử dụng để thay thế.
+
+
+
+
+
+@  Toán tử gán trong lập trình (Assignment Operators in Programming)
+
++) Toán tử gán là gì?
+
+\- Toán tử gán là một hoặc hai ký hiệu được sử dụng để gán giá trị cho một biến.
+
+\- Các toán tử gán phổ biến nhất là:  =, +=, -=, \*=, /=
+
+
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+x = 10
+
+print(x)
+
+kết quả:  10
+
+
+
+\#Đối với JavaScript:
+
+const x = 10;
+
+console.log(x);
+
+kết quả:  10
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;int x = 10;
+
+&nbsp;System.out.println(x);
+
+&nbsp;}
+
+}
+
+kết quả:  10
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+int x = 10;
+
+cout << x;
+
+return 0;
+
+}
+
+kết quả:   10
+
+
+
+
+
+@ Toán tử so sánh trong lập trình (Comparison Operators in Programming)
+
++) Toán tử so sánh là gì?
+
+\- Toán tử so sánh là một hoặc nhiều ký hiệu cho máy tính biết cách so sánh hai giá trị hoặc biến.
+
+\- Kết quả của toán tử so sánh là giá trị boolean ( true hoặc false).
+
+\- Các toán tử so sánh phổ biến nhất là:  ==, !=, >, <, >=, <=
+
+\- Trong ví dụ dưới đây, chúng ta sử dụng toán tử   ==    để so sánh giá trị 10 với giá trị 5, để kiểm tra xem chúng có bằng nhau không:
+
+
+
+VÍ DỤ: 
+
+\#Đối với Python:
+
+print(10 == 5)
+
+kết quả:  False
+
+
+
+\#Đối với JavaScript:
+
+console.log(10 == 5);
+
+kết quả:  false
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(String\[] args) {
+
+&nbsp;  System.out.println(10 == 5);
+
+&nbsp;}
+
+}
+
+kết quả:  false
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp; cout << (10 == 5);          #toán tử so sánh với C++ phải để trong dấu ngoặc đơn ()
+
+&nbsp; return 0;
+
+}
+
+kết quả:  0               #0 nghĩa là false, 1 nghĩa là true
+
+
+
+
+
+@ Toán tử logic trong lập trình (Logical Operators in Programming)
+
++) Toán tử logic là gì?
+
+\- Toán tử logic là một hoặc hai ký hiệu hoặc một từ khóa cho máy tính biết cách kết hợp các câu lệnh có điều kiện.
+
+\- Kết quả của việc sử dụng toán tử logic là giá trị boolean ( true hoặc false).
+
+\- Các toán tử logic phổ biến nhất là:  \&\&, ||, !
+
+
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+print(10 == 5 \&\& 10 != 5)
+
+kết quả:  False
+
+
+
+\#Đối với JavaScript:
+
+console.log(10 == 5 \&\& 10 != 5);
+
+kết quả:  false
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp; System.out.println(10 == 5 \&\& 10 != 5);
+
+&nbsp;}
+
+}
+
+kết quả:  false
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+cout << (10 == 5 \&\& 10 != 5);        #toán tử logic với C++ phải để trong dấu ngoặc đơn ()
+
+return 0;
+
+}
+
+kết quả:  0      #0 nghĩa là false, 1 nghĩa là true
+
+
+
+
+
+@ Toán tử Bitwise trong lập trình (Bitwise Operators in Programming)
+
++) Toán tử Bitwise là gì?
+
+\- Toán tử bitwise là một ký hiệu hoặc từ khóa cho máy tính biết phải thực hiện thao tác nào, từng bit một, trên các giá trị hoặc biến.
+
+\- Các toán tử Bitwise phổ biến nhất là: \&, |, ^, ~, <<, >>
+
+\- Mọi dữ liệu trong máy tính được lưu trữ dưới dạng chuỗi 0 và 1. Điều này có thể sử dụng toán tử bitwise dễ thao tác dữ liệu.
+
+
+
+LƯU Ý:   Với a << n thì a × (2^n)       ;     a >> n thì a : (2^n)
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+a = 0b1010
+
+b = 0b0110
+
+result = a | b
+
+print(bin(result))            #bin là viết tắt của binary để print ra nhị phân của Python
+
+kết quả:  0b1110
+
+
+
+\#Đối với JavaScript:  
+
+const a = 0b1010;
+
+const b = 0b0110;
+
+const result = a | b;
+
+console.log(result.toString(2));   #result.toString(2)); để print ra nhị phân trong JavaScript
+
+kết quả:   1110
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;   int a = 0b1010;
+
+&nbsp;   int b = 0b0110;
+
+&nbsp;   int result = a | b;
+
+&nbsp;   System.out.println(Integer.toBinaryString(result));    #Integer.toBinaryString(result)); để print ra nhị phân trong Java
+
+&nbsp;}
+
+}
+
+kết quả:   1110
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+\# include <bitset>           #Đây là thư viện binary của C++ phải khai báo
+
+using namespace std;
+
+int main() {
+
+&nbsp; int a = 0b1010;
+
+&nbsp; int b =  0b0110;
+
+&nbsp; int result = a | b;
+
+&nbsp; cout << bitset<4>(result);     #bitset<4>(result); để print ra nhị phân trong C++
+
+&nbsp; return 0;
+
+}
+
+kết quả:   1110
+
+
+
+\*\*\* COMMENTS IN PROGRAMMING(Bình luận trong lập trình)
+
++) Bình luận là gì?
+
+\- Bình luận là một phần trong mã của bạn không được thực thi.
+
+\- Bình luận được sử dụng để giải thích, làm rõ hoặc bình luận mã cho chính bạn hoặc những người khác có thể đọc sau.
+
+&nbsp;  - Bình luận làm cho mã dễ đọc và dễ bảo trì hơn.
+
+&nbsp;  - Chúng giúp ghi lại mục đích hoặc logic của các phần mã.
+
+&nbsp;  - Chúng có thể được sử dụng để tạm thời vô hiệu hóa mã để gỡ lỗi.
+
+
+
++) Tại sao nên sử dụng bình luận?
+
+\- Bình luận tốt giúp mã dễ hiểu và dễ bảo trì.
+
+&nbsp; - Bình luận có thể:
+
+Giải thích logic phức tạp.
+
+Mô tả mục đích của các hàm, lớp hoặc tệp.
+
+Đánh dấu các phần cần cải thiện.
+
+Làm cho việc cộng tác với người khác dễ dàng hơn.
+
+Gỡ lỗi mã bằng cách tạm thời vô hiệu hóa các dòng hoặc khối.
+
+
+
++) Các loại bình luận
+
+&nbsp; - Hầu hết các ngôn ngữ lập trình đều hỗ trợ một số loại chú thích sau:
+
+
+
+1\. Bình luận một dòng
+
+\- Được sử dụng để giải thích ngắn gọn hoặc ghi chú.
+
+Hoặc là một dòng đầy đủ:
+
+VÍ DỤ:
+
+// this line is a comment
+
+print("Hello");
+
+
+
+Hoặc ở cuối dòng:
+
+VÍ DỤ: print("Hello");   #this is a comment
+
+
+
+2\. Bình luận nhiều dòng
+
+\- Được sử dụng cho các giải thích dài hơn. Cú pháp thay đổi tùy theo ngôn ngữ.
+
+VÍ DỤ:
+
+/\*This is a comment
+
+that spans over
+
+multiple lines\*/
+
+print("Hello");
+
+
+
+3\. Bình luận nội tuyến
+
+\- Bình luận cũng có thể xuất hiện bên trong một dòng mã. Trong các ngôn ngữ hỗ trợ bình luận nhiều dòng, bạn có thể đặt bình luận vào giữa một câu lệnh.
+
+\- Đôi khi điều này được sử dụng để nhanh chóng thay đổi giá trị hoặc logic để thử nghiệm.
+
+VÍ DỤ:
+
+firstname = /\*"Tin"\*/"Tin";
+
+print("Hello" + firstname);
+
+
+
+LƯU Ý:Kỹ thuật này không hoạt động trong Python vì Python không hỗ trợ chú thích khối bên trong câu lệnh.
+
+
+
++) Bình luận bằng nhiều ngôn ngữ khác nhau
+
+
+
+Language	                             Single-line	                   Multi-line	
+
+Python	                             # comment	          """ multi-line comments """	
+
+JavaScript	                             // comment	            /\* multi-line comments \*/	
+
+Java                                       // comment	            /\* multi-line comments \*/	
+
+C	                                     // comment	            /\* multi-line comments \*/	
+
+C++	                                     // comment	            /\* multi-line comments \*/	
+
+HTML	                          <!-- comment -->	   <!-- multi-line comments -->	
+
+SQL	                                       -- comment	   /\* multi-line comments \*/	
+
+Bash                                     	# comment	    : << 'COMMENT' multi-line comments COMMENT
+
+
+
++) Bình luận nội tuyến
+
+\- là bình luận xuất hiện trên cùng một dòng với mã hoặc thậm chí bên trong một dòng mã. Chúng hữu ích để giải thích một phần cụ thể của một câu lệnh hoặc nhanh chóng thay đổi mã để kiểm tra và gỡ lỗi.
+
+&nbsp;   Bình luận nội dòng (giữa dòng): Đặt bên trong câu lệnh.
+
+&nbsp;   Bình luận nội tuyến cuối dòng: Được đặt sau một câu lệnh để giải thích mục đích của câu lệnh đó.
+
+
+
+VÍ DỤ:
+
+\#Đối với JavaScript:
+
+let x = 10;
+
+let y = /\*5\*/ 7;
+
+let z = x+y;
+
+console.log(z); // outputs 17
+
+
+
+\#Đối với Java:
+
+int x = 10;
+
+int y = /\*5\*/ 7;
+
+int z = x + y;
+
+System.out.println(z);  #outputs 17
+
+
+
+\#Đối với C:
+
+int x = 10;
+
+int y = /\*5\*/ 7;
+
+int z = x+y;
+
+printf("%d\\n", y);  #output 17
+
+
+
+\#Đối với C++:
+
+int x = 10;
+
+int y = /\*5\*/ 7;
+
+in z = x + y;
+
+std::cout << y << std::endl;  #output 17
+
+
+
+\#Đối với HTML:
+
+<p>Hello <!--TinTin--> TinTưởng</p> <!--Outputs "Hello Tin" -->
+
+
+
+\#Đối với SQL:
+
+SELECT \* FROM customers
+
+WHERE city = /\*"Vietnam"\*/ "USA";  //Returns all customers from USA
+
+
+
++) Sử dụng chú thích để gỡ lỗi
+
+&nbsp;   Bình luận mã: Vô hiệu hóa một số phần mã của bạn mà không xóa chúng, giúp bạn dễ dàng khôi phục sau này.
+
+&nbsp;   Kiểm tra những thay đổi một cách an toàn: Thử logic mới trong khi vẫn giữ nguyên mã gốc dưới dạng bình luận để tham khảo.
+
+&nbsp;   Phân lập lỗi: Bằng cách bình luận các phần, bạn có thể thu hẹp phạm vi lỗi xảy ra.
+
+
+
+VÍ DỤ (Gỡ lỗi)
+
+\#Đối với Python:
+
+\# Debugging by commenting out a line
+
+x = 10
+
+y = 0
+
+\# y = 5
+
+result = x + y
+
+print(result)
+
+
+
+\#Đối với JavaScript:
+
+// Debugging by commenting out a line
+
+let x = 10;
+
+let y = 0;
+
+// y = 5;
+
+let result = x + y;
+
+console.log(result);
+
+
+
+\#Đối với Java:
+
+// Debugging by commenting out a line
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;   int x = 10;
+
+&nbsp;   int y = 0;
+
+&nbsp;   // y = 5;
+
+&nbsp;   int result = x + y;
+
+&nbsp;   System.out.println(result);
+
+&nbsp; }
+
+}
+
+
+
+\#Đối với C/C++:
+
+// Debugging by commenting out a line
+
+\#include 
+
+using namespace std;
+
+int main() {
+
+&nbsp; int x = 10;
+
+&nbsp; int y = 0;
+
+&nbsp; // y = 5;
+
+&nbsp; int result = x + y;
+
+&nbsp; cout << result << endl;
+
+&nbsp; return 0;
+
+}
+
+
+
+\#Đối với HTML:
+
+<!-- Debugging by commenting out a line -->
+
+<!-- <p>This paragraph is temporarily hidden for debugging</p> -->
+
+<p>Hello, world!</p>
+
+
+
+\#Đối với SQL:
+
+-- Debugging by commenting out a line
+
+-- SELECT \* FROM Cutomers;
+
+SELECT \* FROM Products;
+
+
+
+\#Đối với bash:
+
+\# Debugging by commenting out a line
+
+\# rm important\_file.txt
+
+echo "Safe for now!"
+
+
+
+TIPS: Nhớ xóa hoặc cập nhật chú thích gỡ lỗi trước khi hoàn thiện mã để giữ cho mã sạch và dễ bảo trì.
+
+
+
++) THỰC HÀNH TỐT NHẤT CHO BÌNH LUẬN
+
+Viết bình luận rõ ràng và súc tích
+
+Cập nhật các bình luận với mã của bạn
+
+Đừng nêu điều hiển nhiên (tránh "tăng x thêm 1" đối với x += 1)
+
+Sử dụng bình luận để giải thích tại sao , không chỉ cái gì
+
+Xóa các bình luận lỗi thời hoặc gây hiểu lầm
+
+
+
+===> Bình luận là công cụ quan trọng giúp mã của bạn dễ đọc, dễ bảo trì và dễ cộng tác. Hãy sử dụng chúng một cách khôn ngoan!
+
+
+
+\*\*\* Bit và Bytes trong lập trình \*\*\*
+
+\- Bit và Byte là đơn vị dữ liệu nhỏ nhất trong máy tính.
+
+\- Một bit là một chữ số nhị phân duy nhất, có giá trị là 0 hoặc 1.
+
+\- Một byte là một nhóm gồm 8 bit.
+
+
+
++) Bit là gì?
+
+\- Bit là đơn vị dữ liệu nhỏ nhất có thể có trong máy tính.
+
+\- Mỗi bit giữ giá trị là 0 hoặc 1.
+
+Các bit được lưu trữ theo nhiều cách khác nhau:
+
+Trong bộ nhớ máy tính , một bit được lưu trữ dưới dạng điện áp, trong đó điện áp trên ngưỡng nhất định biểu thị a 1 và điện áp dưới ngưỡng đó biểu thị a 0  .
+
+Trong ổ đĩa cứng , một bit được lưu trữ dưới dạng từ tính, trong đó một vùng từ hóa theo một hướng biểu diễn a 1, và một vùng từ hóa theo hướng ngược lại biểu diễn a 0  .
+
+Trong đĩa CD, DVD và đĩa Blu-ray , một bit được lưu trữ dưới dạng hố hoặc vùng phẳng. Hố là vùng có bề mặt thấp hơn bề mặt xung quanh và biểu diễn 1. Vùng phẳng là khi không có hố và biểu diễn 0  .
+
+
+
++) Byte là gì?
+
+\- Một byte là một nhóm gồm 8 bit, ví dụ 10001011.
+
+\- Mỗi bit có thể là 0 hoặc 1, và với 8 bit trong một byte, thì có 2^8 = 256 giá trị khác nhau mà một byte có thể có.
+
+Sử dụng một byte, chúng ta có thể lưu trữ:
+
+Một pixel có một trong 256 màu khác nhau.
+
+Một số không dấu từ 0 đến 255.
+
+Một số có dấu từ -128 đến 127.
+
+Một ký tự trong bảng mã ASCII .
+
+
+
+\- Điều này có nghĩa là byte cụ thể có thể là:  10001011
+
+&nbsp;  Một điểm ảnh có màu cụ thể.
+
+&nbsp;  Số không dấu 139
+
+&nbsp;  Số có dấu -117 (bit ngoài cùng bên trái là 1, nghĩa là đây là số âm).
+
+&nbsp;  Ký tự <, từ bảng ASCII mở rộng ISO-8859-1 .
+
+(Nhưng thông thường, máy tính hiện đại sử dụng nhiều hơn một byte để lưu trữ một ký tự, số hoặc màu sắc.)
+
+
+
++) Lưu trữ nhóm Byte
+
+Màu sắc:
+
+Ví dụ, màu xanh này được tạo bằng mã CSS rgb(0,153,204) và được lưu trữ bằng 3 byte:
+
+00000000(0) cho màu đỏ
+
+10011001(153) cho màu xanh lá cây
+
+11001100(204) cho màu xanh
+
+Mã màu cho các màu khác có thể được tìm thấy bằng cách sử dụng công cụ chọn màu này 
+
+Sử dụng 3 byte, chúng ta có thể lưu trữ 2 24 = 16.777.216 màu khác nhau.
+
+
+
+Nhân vật:
+
+Lưu trữ ký tự bằng mã hóa UTF-8 , một ký tự có thể được lưu trữ trong 1 đến 4 byte.
+
+Trong UTF-8, chữ cái gđược lưu trữ bằng 1 byte dưới dạng 01100111, và biểu tượng cảm xúc mặt cười 😊 được lưu trữ bằng 4 byte dưới dạng 11110000 10011111 10011000 10001010.
+
+Sử dụng 1 đến 4 byte, chúng ta có thể lưu trữ 1.112.064 ký tự khác nhau.
+
+
+
+Số:
+
+Việc lưu trữ các số rất lớn hoặc cần độ chính xác cao, hoặc cả hai, đều đòi hỏi rất nhiều dung lượng lưu trữ dữ liệu.
+
+Ví dụ, lưu trữ số toán học pi 𝜋 = 3.141592...trong Python hoặc JavaScript, cần 64 bit (theo tiêu chuẩn IEEE 754).
+
+Sử dụng 64 bit để lưu trữ số giúp có thể lưu trữ số lớn và số có độ chính xác cao, cho phép chúng ta thực hiện các phép tính rất chính xác.
+
+
+
++) Đơn vị lưu trữ dữ liệu
+
+\- Khi lưu trữ dữ liệu, chúng ta có thể sử dụng nhiều đơn vị khác nhau để đo kích thước của dữ liệu.
+
+\- Trong đơn vị đo dữ liệu, chữ hoa "B" được dùng để biểu thị "byte", chữ thường "b" được dùng để biểu thị "bit".
+
+Để lưu trữ nhiều byte, chúng ta sử dụng các đơn vị:
+
+Byte (B)
+
+Kilobyte (kB)
+
+Megabyte (MB)
+
+Gigabyte (GB)
+
+Terabyte (TB)
+
+
+
+Hệ thống đơn vị quốc tế (SI) định nghĩa các tiền tố:
+
+kilo- (k), nghĩa là 1 000
+
+mega- (M), nghĩa là 1 000 000
+
+giga- (G), nghĩa là 1 000 000 000
+
+tera- (T), nghĩa là 1 000 000 000 000
+
+==> Vì vậy, 1 kilobyte là 1 000 byte, 1 megabyte là 1 000 000 byte, 1 gigabyte là 1 000 000 000 byte và 1 terabyte là 10^12 byte.
+
+
+
+Khi lưu trữ dữ liệu, chúng ta sử dụng các đơn vị này để đo kích thước của dữ liệu.
+
+Ví dụ, lưu trữ hình ảnh con hổ có kích thước 500x300 pixel bên dưới, với 3 byte cho mỗi pixel để lưu trữ màu sắc (độ sâu màu 24 bit), cần 500 \* 300 \* 3 = 450 000 byte.
+
+(Hình ảnh trên có dung lượng là 450.000 byte hoặc 450 kB (kilobyte). )
+
+Nhưng trong máy tính, khi sử dụng hệ nhị phân thay vì hệ thập phân, việc đo đơn vị lưu trữ dữ liệu có thể hơi khó hiểu, vì 1 kilobyte đôi khi bằng 2 10 = 1024 byte thay vì 1 000 byte, và 1 megabyte đôi khi bằng 2 20 = 1024 \* 1024 byte thay vì 1 000 000 byte, v.v.
+
+Sử dụng phép đo này, hình ảnh trên là 450 000 / 1024 = 441 kB, gần giống như trước nhưng không hoàn toàn.
+
+
+
+Để tránh sự nhầm lẫn này, Ủy ban Kỹ thuật Điện quốc tế (IEC) đã định nghĩa các đơn vị sau:
+
+kib- (Ki), nghĩa là 1024
+
+mebi- (Mi), nghĩa là 1024 \* 1024
+
+gibi- (Gi), nghĩa là 1024 \* 1024 \* 1024
+
+==>Vì vậy, để rõ ràng và chính xác, chúng ta phải nói rằng hình ảnh trên có kích thước là 450 kB hoặc 441 KiB.
+
+
+
++) Đơn vị truyền dữ liệu
+
+Đo tốc độ truyền dữ liệu cũng giống như đo đơn vị lưu trữ dữ liệu, nhưng có thêm đơn vị "trên giây(per second)" ở cuối.
+
+Đơn vị đo tốc độ truyền dữ liệu theo bit là "bit trên giây" (bps hoặc b/s), và đơn vị đo tốc độ truyền dữ liệu theo byte là "byte trên giây" (Bps hoặc B/s).
+
+
+
+Khi truyền lượng dữ liệu lớn hơn, chúng tôi sử dụng tiền tố:
+
+kilobit trên giây (kbps)
+
+megabit trên giây (Mbps)
+
+gigabit trên giây (Gbps)
+
+(Với kilo-, mega- và giga- lần lượt chỉ 1000, 1 000 000 và 1 000 000 000.)
+
+Và các tiền tố tương tự cũng được sử dụng cho tốc độ truyền dữ liệu theo byte.
+
+Giống như với các đơn vị lưu trữ dữ liệu, các tiền tố kibi-, mebi- và gibi- nên được sử dụng để chỉ 1024, 1024 \* 1024 và 1024 \* 1024 \* 1024.
+
+
+
+Tốc độ truyền dữ liệu có thể gây nhầm lẫn.
+
+500 Mbps có vẻ nhanh hơn nhiều so với 62,5 MBps, phải không?
+
+Nhưng 500 Mbps thực tế giống với 62,5 MBps (500 / 8 = 62,5). Chữ thường "b" có nghĩa là "bit", và chữ hoa "B" có nghĩa là "byte".
+
+
+
+\*\*\* BINARY NUMBERS IN PROGRAMMING (Số nhị phân trong lập trình) \*\*\*
+
+\- Số nhị phân là số chỉ có hai giá trị có thể có cho mỗi chữ số: 0 và 1.
+
+
+
++) Số nhị phân là gì?
+
+\- Một số nhị phân chỉ có thể có các chữ số có giá trị 0 hoặc 1.
+
+\- Điều quan trọng là phải hiểu số nhị phân vì chúng là cơ sở của mọi dữ liệu số, vì máy tính chỉ có thể lưu trữ dữ liệu ở dạng nhị phân, sử dụng bit và byte.
+
+\- Thuật ngữ thập phân bắt nguồn từ tiếng Latin "decem", có nghĩa là "mười" vì hệ số này (các con số thông thường hàng ngày của chúng ta) dựa trên mười chữ số: 0,1,2,3,4,5,6,7,8,và 9, để biểu diễn các giá trị.
+
+\- Tương tự như vậy, thuật ngữ nhị phân xuất phát từ tiếng Latin "bi", có nghĩa là "hai", bởi vì hệ thống số này chỉ sử dụng hai chữ số: 0 và 1 để biểu diễn các giá trị.
+
+&nbsp; 
+
++) Đếm số thập phân
+
+\- Hệ thập phân có 10 chữ số khác nhau để lựa chọn (0,..,9).
+
+\- Chúng ta bắt đầu đếm từ giá trị thấp nhất: 0.
+
+\- Đếm ngược từ dưới lên 0 trông như thế này: 1,2,3,4,5,6,7,8,9.
+
+\- Sau khi đếm đến 9, chúng ta đã sử dụng hết tất cả các chữ số khác nhau có sẵn trong hệ thập phân, do đó chúng ta cần thêm một chữ số mới 1vào bên trái và đặt lại chữ số ngoài cùng bên phải thành 0, chúng ta có 10.
+
+\- Điều tương tự cũng xảy ra tại 99. Để đếm tiếp, chúng ta cần thêm một chữ số mới 1vào bên trái và đặt lại các chữ số hiện có thành 0, ta được 100.
+
+\- Đếm ngược, mỗi lần tất cả các tổ hợp chữ số có thể đã được sử dụng, chúng ta phải thêm một chữ số mới để tiếp tục đếm. Điều này cũng đúng khi đếm bằng số nhị phân.
+
+
+
++) Đếm trong hệ nhị phân
+
+\- Đếm theo hệ nhị phân rất giống với đếm theo hệ thập phân, nhưng thay vì sử dụng 10 chữ số khác nhau, chúng ta chỉ có hai chữ số khả thi: 0và 1.
+
+Chúng ta bắt đầu đếm hệ nhị phân:
+
+&nbsp;                                  0
+
+Số tiếp theo là:           
+
+&nbsp;                                  1 
+
+
+
+Nhưng bây giờ chúng ta đã sử dụng hết tất cả các chữ số khác nhau có sẵn trong hệ nhị phân, vì vậy chúng ta cần thêm một chữ số mới 1vào bên trái và đặt lại chữ số ngoài cùng bên phải thành 0, chúng ta có 10.
+
+Chúng ta tiếp tục đếm:
+
+&nbsp;                                      10
+
+
+
+&nbsp;                                      11 
+
+
+
+Nó lại xảy ra lần nữa! Chúng ta đã sử dụng hết tất cả các tổ hợp giá trị có thể, vì vậy chúng ta cần thêm một chữ số mới 1vào bên trái và đặt lại các chữ số hiện có thành 0, chúng ta có 100.
+
+
+
+Điều này tương tự như những gì xảy ra trong hệ thập phân khi chúng ta đếm từ 99 đến 100.
+
+Sử dụng chữ số thứ ba, chúng ta tiếp tục: 
+
+&nbsp;                              100
+
+
+
+&nbsp;                               101
+
+
+
+&nbsp;                               110
+
+
+
+&nbsp;                               111
+
+
+
+Và bây giờ chúng ta lại sử dụng hết tất cả các chữ số khác nhau, vì vậy chúng ta cần thêm một chữ số nữa 1vào bên trái và đặt lại các chữ số hiện có thành 0, chúng ta có 1000.
+
+Sử dụng chữ số thứ tư mới, chúng ta có thể tiếp tục đếm:
+
+
+
+1000
+
+
+
+1001
+
+
+
+...
+
+
+
+..
+
+Và cứ thế tiếp tục.
+
+===> Việc hiểu số nhị phân sẽ trở nên dễ dàng hơn nhiều nếu bạn có thể thấy được điểm tương đồng giữa cách đếm theo hệ nhị phân và cách đếm theo hệ thập phân.
+
+
+
++) Chuyển đổi thập phân sang thập phân
+
+\- Để hiểu cách số nhị phân được chuyển đổi thành số thập phân, trước tiên bạn nên xem cách số thập phân có giá trị như thế nào trong hệ thập phân cơ số 10.
+
+Số thập phân 374 có 3 hàng trăm, 7 hàng chục và  4 hàng đơn vị, đúng không?
+
+Chúng ta có thể viết như sau:  374 = 3.10^2 + 7.10^1 + 4.10^0
+
+&nbsp;                                                       = 3.100 + 7.10 + 4.1
+
+&nbsp;                                                       = 300 + 70 + 4 = 374
+
+=> Phép toán trên giúp chúng ta hiểu rõ hơn về cách chuyển đổi số nhị phân sang số thập phân.
+
+
+
+LƯU Ý cách 10 xuất hiện ba lần ở dòng đầu tiên của phép tính?
+
+&nbsp;                  374 = 3.10^2 + 7.10^1 + 4.10^0
+
+Đó là bởi vì 10 là cơ sở của hệ thống số thập phân. Mỗi chữ số thập phân là bội của 10 và đó là lý do tại sao nó được gọi là hệ cơ số 10.
+
+
+
++) Chuyển đổi nhị phân sang thập phân 
+
+\- Khi chuyển đổi từ hệ nhị phân sang hệ thập phân, chúng ta nhân các chữ số với lũy thừa của 2(thay vì lũy thừa của 10).
+
+Chúng ta hãy chuyển đổi số nhị phân 101 sang số thập phân:
+
+&nbsp;        101 = 1.2^2 + 0.2^1 + 1.2^0
+
+&nbsp;              = 1.4 + 0.2 + 1.1
+
+&nbsp;              = 4 + 0 + 1 = 5
+
+Ở dòng tính toán đầu tiên, mỗi chữ số nhị phân được nhân với 2 theo lũy thừa của vị trí chữ số đó.
+
+Vị trí đầu tiên là 0, bắt đầu từ chữ số bên phải nhất. Ví dụ, chữ số bên trái nhất được nhân với 2^2 vì vị trí của chữ số tận cùng bên trái là 2.
+
+Thực tế là mỗi chữ số nhị phân là bội số của 2 nên nó được gọi là hệ cơ số 2 .
+
+Phép tính trên cho thấy số nhị phân 101 bằng số thập phân 5.
+
+
+
+VÍ DỤ KHÁC (chuyển đổi số nhị phân 110101 sang số thập phân)
+
+\#cách đơn giản để biết là nhân cho 2 mũ mấy là đếm tất cả con số bắt đầu từ con số thứ hai từ trái sang phải
+
+&nbsp;      110101 = 1.2^5 + 1.2^4 + 0.2^3 + 1.2^2 +0.2^1 + 1.2^0 
+
+&nbsp;                   = 53
+
+
+
+===> Như bạn thấy, mỗi chữ số nhị phân là bội của số 2, 2 theo lũy thừa của vị trí chữ số đó.
+
+
+
++) Chuyển đổi thập phân sang nhị phân
+
+\- Để chuyển đổi số thập phân sang số nhị phân, chúng ta có thể chia cho 2 nhiều lần, trong khi vẫn giữ nguyên số dư.
+
+Chúng ta hãy chuyển đổi 13 sang nhị phân:
+
+&nbsp;   13 : 2 = 6 , phần còn lại là 1
+
+&nbsp;    6 : 2 = 3 , phần còn lại là 0 
+
+&nbsp;    3 : 2 = 1 , phàn còn lại là 1
+
+&nbsp;    1 : 2 = 0 , phần còn lại là 1
+
+=> Đọc số dư từ dưới đi lên, ta được  1101  , là biểu diễn nhị phân của 13.
+
+
+
++) Số nhị phân âm
+
+\- Số nhị phân cũng có thể biểu diễn các giá trị âm bằng cách diễn giải bit ngoài cùng bên trái là dấu.
+
+\- Một số nhị phân có dấu là số âm nếu bit ngoài cùng bên trái là 1, và là số dương nếu bit ngoài cùng bên trái là 0.
+
+\- Sử dụng bit ngoài cùng bên trái làm bit dấu, số dương cao nhất có thể biểu diễn bằng 8 bit là 01111111, tức là 127.
+
+\- Các số nhị phân có dấu là số dương (bit ngoài cùng bên trái là 0), được tính thành số thập phân giống như mô tả ở trên trang này.
+
+Nhưng khi bit dấu là 1, thì số đó là số âm và người ta sử dụng phương pháp bù hai để tính giá trị thập phân.
+
+Phương pháp bổ sung của hai đảo ngược tất cả các bit của số nhị phân (trừ bit dấu) và cộng 1vào kết quả.
+
+\- Hãy lấy số nhị phân 11111110làm ví dụ.
+
+\- Máy tính nhận thấy bit dấu là 1, do đó nó biết số này là số âm và sử dụng phương pháp bù 2 để tính giá trị thập phân.
+
+\- Loại bỏ dấu, ta được 1111110.
+
+\- Lật ngược tất cả các bit, ta được 0000001.
+
+\- Cộng 1vào kết quả, ta được 0000010kết quả là 2.
+
+\- Vì số ban đầu là số âm nên kết quả của việc chuyển đổi số nhị phân 11111110có dấu sang số thập phân là -2.
+
+
+
++) Các phép toán nhị phân khác
+
+Số nhị phân có thể được cộng, trừ, nhân và chia giống như số thập phân.
+
+Trên thực tế, máy tính có thể thực hiện nhiều phép tính hơn trên số nhị phân, nhưng trang này chỉ nhằm mục đích cung cấp hiểu biết cơ bản về số nhị phân
+
+
+
+\*\*\* HEXADECIMAL NUMBERS IN PROGRAMMING (Số thập lục phân trong lập trình) \*\*\*
+
+\- Số thập lục phân là số có mười sáu giá trị có thể có cho mỗi chữ số: 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E, và F.
+
+
+
++) Số thập lục phân là gì?
+
+\- Số thập lục phân sử dụng các chữ số có giá trị từ 0 đến 9, giống như hệ thập phân thông thường của chúng ta, nhưng sử dụng các giá trị từ A đến F.
+
+\- Thuật ngữ thập lục phân bắt nguồn từ tiếng Latin 'hex', có nghĩa là 'sáu', và 'decimal', có nghĩa là 'mười', vì hệ số này có mười sáu chữ số.
+
+\- Lý do sử dụng số thập lục phân là vì chúng gọn nhẹ hơn số thập phân và dễ chuyển đổi sang số nhị phân hơn vì một chữ số thập lục phân tương ứng chính xác với bốn chữ số nhị phân.
+
+Ví dụ, số thập lục phân 0 ở dạng số nhị phân 0000 và F ở dạng số nhị phân 1111.
+
+\- Điều này có nghĩa là việc viết ba byte (24 bit) theo hệ thập lục phân FF0000 chỉ cần 6 ký tự, dễ hơn nhiều so với việc viết cùng một số theo hệ nhị phân.
+
+Và viết   #FF0000   thực chất là cách thiết lập màu đỏ bằng RGB trong CSS, với các số thập lục phân.
+
+
+
++) Đếm số thập phân
+
+\- Để hiểu rõ hơn về cách đếm bằng số thập lục phân, trước tiên chúng ta cần hiểu về các số mà chúng ta thường dùng: số thập phân.
+
+\- Hệ thập phân có 10 chữ số khác nhau để lựa chọn (0,..,9).
+
+\- Chúng ta bắt đầu đếm từ giá trị thấp nhất: 0.
+
+\- Đếm ngược từ dưới lên 0 trông như thế này: 1, 2, 3, 4, 5, 6, 7, 8, 9.
+
+\- Sau khi đếm đến 9, chúng ta đã sử dụng hết tất cả các giá trị khác nhau có sẵn trong hệ thập phân, do đó chúng ta cần thêm một chữ số mới 1vào bên trái và đặt lại chữ số ngoài cùng bên phải thành 0, chúng ta có 10.
+
+\- Điều tương tự cũng xảy ra tại 99. Để đếm tiếp, chúng ta cần thêm một chữ số mới 1vào bên trái và đặt lại các chữ số hiện có thành 0, ta được 100.
+
+\- Đếm ngược, mỗi khi đã sử dụng hết tất cả các tổ hợp chữ số có thể, chúng ta phải thêm một chữ số mới để tiếp tục đếm. Điều này cũng đúng khi đếm bằng số nhị phân và số thập lục phân.
+
+
+
++) Đếm theo hệ thập lục phân
+
+\- Đếm theo hệ thập lục phân rất giống với đếm theo hệ thập phân để bắt đầu bằng: 0,1,2,3,4,5,6,7,8,9.
+
+\- Đến thời điểm này trong hệ thập phân, chúng ta đã sử dụng hết tất cả các chữ số khác nhau có sẵn, nhưng trong hệ thập lục phân, chúng ta có thêm 6 chữ số nữa, vì vậy chúng ta tiếp tục đếm tiếp!
+
+&nbsp;            A
+
+&nbsp;            B
+
+&nbsp;            C
+
+&nbsp;            D
+
+&nbsp;            E
+
+&nbsp;            F
+
+
+
+\- Đến thời điểm này, chúng ta đã sử dụng hết tất cả các chữ số khác nhau có sẵn trong hệ thập lục phân, do đó chúng ta cần thêm một chữ số mới 1 vào bên trái và đặt lại chữ số hiện có thành 0, chúng ta có 10 (bằng với số thập phân 16).
+
+Chúng ta tiếp tục đếm bằng cách sử dụng hai chữ số:
+
+&nbsp;            10
+
+&nbsp;            11
+
+&nbsp;             ..
+
+&nbsp;             ...
+
+&nbsp;            1F
+
+&nbsp;            20
+
+&nbsp;            21
+
+&nbsp;            ...
+
+&nbsp;            FF             #viết tắt của từ Full Frame hoặc Filling Frame
+
+
+
+\- Chuyện này lại xảy ra một lần nữa! Ta đã dùng hết mọi khả năng khác nhau với hai chữ số, nên ta cần thêm một chữ số mới 1 vào bên trái và đặt lại các chữ số hiện có thành 0, ta có 100, bằng với số thập phân 256.
+
+\- Điều này tương tự như những gì xảy ra trong hệ thập phân khi chúng ta đếm từ 99 đến 100.
+
+\- Việc hiểu các số thập lục phân sẽ trở nên dễ dàng hơn nhiều nếu bạn có thể thấy được điểm tương đồng giữa cách đếm theo hệ thập lục phân và hệ thập phân và nhị phân.
+
+
+
++) Giá trị thập phân
+
+\- Để hiểu cách chuyển đổi số thập lục phân sang số thập phân, trước tiên bạn nên xem cách số thập phân có giá trị như thế nào trong hệ thập phân cơ số 10.
+
+\- Số thập phân 374 có 3 hàng trăm, 7hàng chục và 4hàng đơn vị, đúng không?
+
+Chúng ta có thể viết như sau:
+
+&nbsp;      374 = 3.10^2 + 7.10^1 + 4.10^0
+
+&nbsp;             = 3.100 + 7.10 + 4.1
+
+&nbsp;             = 300 + 70 + 4 = 374
+
+=> Phép toán trên giúp chúng ta hiểu rõ hơn về cách chuyển đổi số thập lục phân sang số thập phân.
+
+
+
+LƯU Ý cách 10 xuất hiện ba lần ở dòng đầu tiên của phép tính?
+
+&nbsp;  374 = 3.10^2 + 7.10^1 + 4.10^0
+
+
+
+Đó là bởi vì 10 là cơ sở của hệ thống số thập phân. Mỗi chữ số thập phân là bội của 10 và đó là lý do tại sao nó được gọi là hệ cơ số 10.
+
+
+
++) Chuyển đổi thập lục phân sang thập phân
+
+\- Khi chuyển đổi từ hệ thập lục phân sang hệ thập phân, chúng ta nhân các chữ số với lũy thừa của 16 (thay vì lũy thừa của 10).
+
+Chúng ta hãy chuyển đổi số thập lục phân 3C sang số thập phân:
+
+&nbsp;        3C = 3.16^1 + 12.16^0 
+
+&nbsp;             = 3.16 + 12.1
+
+&nbsp;             = 60
+
+
+
+\- Ở dòng đầu tiên, mỗi chữ số thập lục phân được nhân với 16 theo lũy thừa của vị trí chữ số đó.
+
+\- Vị trí đầu tiên là 0, bắt đầu từ chữ số tận cùng bên phải. Đó là lý do tại sao C bằng 12, được nhân với 16^0 vì vị trí của C là 0.
+
+\- Thực tế là mỗi chữ số thập lục phân là bội số của 16 nên nó được gọi là hệ cơ số 16 .
+
+===> Phép tính trên cho thấy số thập lục phân 3C bằng số thập phân 60.
+
+
+
++) Chuyển đổi thập phân sang thập lục phân
+
+\- Để chuyển đổi một số thập phân sang số thập lục phân, chúng ta có thể chia cho 16 nhiều lần, trong khi vẫn theo dõi số dư.
+
+Chúng ta hãy chuyển đổi số thập phân 42 sang số thập lục phân:
+
+&nbsp;     42 : 16 = 2 , phần còn lại 10 
+
+&nbsp;      2 : 16 = 0 , phần còn lại 2
+
+
+
+\- Đọc các số dư từ dưới lên trên, ở 10 dạng thập lục phân là A, 2 vẫn là 2, ta có được 2A biểu diễn thập lục phân là 42.
+
+
+
+Điều quan trọng cần lưu ý là tại sao chúng ta lại sử dụng số thập lục phân.
+
+Số thập lục phân được sử dụng vì chúng là dạng biểu diễn nhỏ gọn hơn của số nhị phân, nghĩa là chúng dễ viết và dễ đọc hơn.
+
+Ví dụ, giá trị của B dễ viết và đọc hơn giá trị của 1011.
+
+Hơn nữa, mỗi chữ số thập lục phân được ánh xạ chính xác thành 4 chữ số nhị phân, nghĩa là có 16 giá trị khả dĩ cho một chữ số thập lục phân, giống như có 16 giá trị khả dĩ cho một nhóm 4 chữ số nhị phân.
+
+Vì vậy, ví dụ, một giá trị một byte (8 bit) có thể được biểu diễn chính xác bằng 2 chữ số thập lục phân.
+
+
+
+\*\*\* BOOLEAN ALGEBRA (Đại số Boolean) \*\*\*
+
+\- Đại số boolean là môn toán liên quan đến các phép toán trên các giá trị Boolen.
+
+\- "Boolean" được viết hoa chữ cái đầu tiên vì nó được đặt theo tên của một người: George Boole (1815-1864), người đã phát triển đại số logic này.
+
+
+
++) Đại số Boolean là gì?
+
+\- Đại số Boolean là ngành nghiên cứu về những gì xảy ra khi các phép toán logic (AND , OR, NOT) được sử dụng trên các giá trị Boolean (đúng hoặc sai).
+
+\- Đại số Boolean giúp chúng ta hiểu cách máy tính và thiết bị điện tử kỹ thuật số hoạt động và cách đơn giản hóa các biểu thức logic.
+
+
+
++) Các biểu diễn khác nhau của đại số Boolean
+
+\- Đại số Boolean có thể được diễn đạt theo nhiều cách khác nhau, tùy thuộc vào ngữ cảnh.
+
+Dưới đây là cách các phép toán logic AND, OR , NOT có thể được được biểu diễn trong toán học và lập trình:
+
+&nbsp;  Logic Operation              Math                                                        Programming
+
+&nbsp;      A AND B                     A.B                                                              A \&\& B 
+
+&nbsp;        A OR B                      A + B                                                             A | | B
+
+&nbsp;        NOT A                         A  #có dấu gạch ngang trên đầu                     !A 
+
+
+
+Phần lớn trang này dành cho đại số Boolean như một dạng toán học, những cũng có một số ví dụ lập trình ở giữa và giải thích về cổng logic ở phần bên dưới.
+
+
+
++) AND , OR, NOT
+
+LƯU Ý: Trong đại số Boolean, chúng ta sử dụng 1 thay vì true và 0 thay vì false.
+
+
+
+AND lấy hai giá trị Boolean. Kết quả chỉ đúng nếu cả hai giá trị đều đúng, nếu không thì sai.
+
+
+
+VÍ DỤ:
+
+A          B            A AND B
+
+1           1                  1
+
+0           1                  0  
+
+1           0                  0
+
+0           0                  0
+
+
+
+OR lấy hai giá trị Boolean và trả về true nếu ít nhất một trong hai giá trị là true, nếu không thì trả về false.
+
+
+
+VÍ DỤ:
+
+A           B              A AND B
+
+1            1                  1
+
+0            1                  1
+
+1            0                  1
+
+0            0                  0
+
+
+
+NOT lấy một giá trị Boolean và biến nó thành giá trị ngược lại. Nếu giá trị là false, phép toán NOT trên giá trị sẽ trả về true, và nếu giá trị là true, phép toán NOT trên giá trị đó sẽ trả về false.
+
+
+
+VÍ DỤ:
+
+A           NOT A
+
+1                0
+
+0                1
+
+
+
++) Viết đại số Boolean
+
+\- Đây là các thành phần được sử dụng để viết đại số Boolean:
+
+&nbsp;    Đúng được viết là 1
+
+&nbsp;    Sai được viết là 0
+
+&nbsp;   AND được viết bằng ký hiệu (.)
+
+&nbsp;   OR được viết bằng ký hiệu (+)
+
+&nbsp;   NOT được viết bằng cách sử dụng dấu gạch chéo ( \_ nhưng nó nằm ở trên đầu)
+
+
+
+AND, OR, NOT cũng có thể được viết bằng các ký hiệu  ∧,∨, Và ¬, nhưng chúng tôi sẽ sử dụng các ký hiệu được nêu trong danh sách ở trên.
+
+
+
+VÍ DỤ về đại số Boolean cơ bản
+
+\- Tính toán   true AND false   bằng đại số Boolean như sau:
+
+&nbsp;             1.0 = 0
+
+=> Phép tính cho chúng ta biết: "true ANDed false thì ra false.
+
+(Sử dụng cú pháp toán học, đại số Boolean có thể được viết theo cách rất ngắn gọn).
+
+
+
+Thực hiện phép toán AND tương tự bằng lập trình sẽ như sau:
+
+\#Đối với Python:
+
+print(True and False)
+
+kết quả:  False
+
+
+
+\#Đối với JavaScript: 
+
+console.log(true \&\& false);
+
+kết quả:  false
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(string\[] args) {
+
+&nbsp;    System.out.println(true \&\& false);
+
+&nbsp;}
+
+}
+
+kết quả:  false
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+cout << (true \&\& false);
+
+return 0;
+
+}
+
+kết quả:  false
+
+
+
+Phép tính "NOT", sử dụng overline, trông như thế này:   ¯¯1 = 0
+
+==> Phép tính cho ta biết: "NOT true sẽ cho kết quả là false".
+
+
+
+Sử dụng "OR" trông như thế này:  1 + 0 = 1
+
+==> Phép tính cho ta biết: true OR false là true".
+
+VÍ DỤ khác:  1 + 1 = 1 (phép OR true với true sẽ cho kết quả là true)
+
+
+
++) Thứ tự các phép tính
+
+\- Giống như có những quy tắc về phép toán nào được thực hiện trước trong toán học thông thường, đại số Boolean cũng có thứ tự các phép toán.
+
+\- Trước khi chuyển sang đại số Boolean phức tạp hơn chúng ta cần biết thứ tự các phép toán
+
+&nbsp;   1.  parentheses
+
+&nbsp;   2.  NOT
+
+&nbsp;   3.  AND 
+
+&nbsp;   4.  OR
+
+
+
+Ví dụ, trong biểu thức này:  1 + 0 . 0
+
+Thứ tự true là phải làm AND trước, vì vậy 0 . 0, biểu thức ban đầu được rút gọn thành:
+
+&nbsp;     1 + 0 
+
+=> Kết quả là 1.
+
+Vì vây, giải biểu thức theo đúng thứ tự:  1 + 0 . 0 = 1 + 0  
+
+&nbsp;                                                                                 = 1
+
+
+
+LƯU Ý: phải tuân theo thứ tự các phép toán trước khi chuyển sang đại số Boolean.
+
+
+
++) Đại số Boolean với các biến
+
+\- Sau khi thiết lập các khái niệm cơ bản của đại số Boolean, cuối cùng chúng ta có thể bắt đầu thấy nhiều kết quả hữu ích và thú vị hơn.
+
+\- Biến Boolean thường được viết bằng chữ in hoa, như A, B, C, v.v...
+
+\- Chúng ta cần coi một biến Boolean là chưa biết, nhưng nó có thể đúng hoặc sai.
+
+
+
+Dưới đây là một số kết quả đại số Boolean cơ bản mà chúng ta thu được khi sử dụng các biến:
+
+&nbsp;     A + 0 = A
+
+&nbsp;     A + 1 = 1
+
+&nbsp;    A + A = A
+
+&nbsp;    A + ¯¯A = 1
+
+&nbsp;    A . 0 = 0
+
+&nbsp;    A . 1 = A
+
+&nbsp;    A . A = A
+
+&nbsp;    A . ¯¯A = 0 
+
+&nbsp;    ¯¯¯ ¯¯A =  A
+
+
+
++) Đơn giản hóa mã bằng cách sử dụng đại số Boolean
+
+\- Các quy tắc trên có thể được sử dụng để đơn giản hóa mã.
+
+
+
+VÍ DỤ: 
+
+\#Đối với Python:
+
+is\_student = true
+
+age = 21
+
+if is\_student and(age < 18 or age >= 18):
+
+print("You can borrow a book from the university library")
+
+kết quả:  You can borrow a book from the university library
+
+
+
+\#Đối với JavaScript:
+
+const is\_student = true
+
+const age = 21
+
+if (is\_student \&\& (age < 18 || age >= 18)) {
+
+&nbsp;   console.log("You can borrow a booke from the university library");
+
+}
+
+kết quả:  You can borrow a book from the university library
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp;  public static void main(string\[] args) {
+
+&nbsp;    boolean is\_student = true;
+
+&nbsp;    int age = 21;
+
+&nbsp;    if (is\_student \&\&(age < 18 || age >= 18) {
+
+&nbsp;      System.out.println("You can borrow a book from the university library");
+
+&nbsp;  }
+
+&nbsp; }
+
+}
+
+kết quả:  You can borrow a book from the university library
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+int main() {
+
+&nbsp;   bool in\_student = true;
+
+&nbsp;   int age = 21;   
+
+&nbsp;   if (is\_student \&\&(age < 18 || age >= 18)) {
+
+&nbsp;      cout << "You can borrow a book from the university library";
+
+}
+
+&nbsp;     return 0;
+
+}
+
+kết quả:  You can borrow a book from the university library
+
+
+
++) Điều kiện(if) được đơn giản hóa
+
+
+
+VÍ DỤ:
+
+\#Đối với Python:
+
+is\_student = True
+
+age = 21
+
+if is\_student:
+
+&nbsp; print("You can borrow a book from the university library")
+
+kết quả: You can borrow a book from the university library
+
+
+
+\#Đối với JavaScirpt:
+
+const is\_student = true
+
+const age = 21
+
+if (is\_student) {
+
+&nbsp; console.log("You can borrow a book from the university library");
+
+}
+
+kết quả: You can borrow a book from the university library
+
+
+
+\#Đối với Java:
+
+public class Main {
+
+&nbsp; public static void main(String\[] args) {
+
+&nbsp;   boolean is\_student = true;
+
+&nbsp;   int age = 21;
+
+&nbsp;   
+
+&nbsp;   if (is\_student) {
+
+&nbsp;     System.out.println("You can borrow a book from the university library");
+
+&nbsp;   }
+
+&nbsp; }
+
+}
+
+kết quả: You can borrow a book from the university library
+
+
+
+\#Đối với C++:
+
+\#include <iostream>
+
+using namespace std;
+
+
+
+int main() {
+
+&nbsp; bool is\_student = true;
+
+&nbsp; int age = 21;
+
+&nbsp; if (is\_student) {
+
+&nbsp;   cout << "You can borrow a book from the university library";
+
+&nbsp; }
+
+&nbsp; return 0;
+
+}
+
+kết quả: You can borrow a book from the university library
+
+
+
+==> Bạn có thể thấy điều kiện này có thể được đơn giản hóa mà không cần sử dụng đại số Boolean, nhưng trong các biểu thức phức tạp hơn, đại số Boolean có thể rất hữu ích.
+
+
+
++) Định luật đại số Boolean
+
+\- Ngoài các định luật đại số Boolean cơ bản được liệt kê ở phần trước, chúng ta còn có các định luật phức tạp hơn.
+
+
+
+Luật giao hoán chỉ cho chúng ta thấy rằng thứ tự của các biến không quan trọng.
+
+&nbsp;    A . (B + C) = A . B + A . C
+
+&nbsp;   A + B . C = (A + B) . (A + C)
+
+Luật đầu tiên ở trên khá đơn giản và tương tự như luật phân phối trong đại số chuẩn.
+
+
+
+Nhưng định luật thứ hai ở trên không rõ ràng lắm, vậy chúng ta hãy xem làm thế nào để đạt được kết quả tương tự, bắt đầu với vế bên phải:
+
+&nbsp;    (A + B) . (A + C)
+
+&nbsp;    = A . A + A . C + B . A + B . C
+
+&nbsp;    = A + A . C + A . B + B . C
+
+&nbsp;    = A . (1 + C + B) + B . C
+
+&nbsp;    = A . 1 + B . C
+
+&nbsp;    = A + B . C
+
+Luật kết hợp cho chúng ta biết rằng chúng ta có thể nhóm các biến theo nhiều cách khác nhau mà không làm thay đổi kết quả.
+
+&nbsp;     (A . B) . C = A . (B . C)
+
+&nbsp;    (A + B) + C = A + (B + C)
+
+
+
++) Luật De Morgan
+
+\- Định luật De Morgan là hai định luật được sử dụng rộng rãi và được công nhận trong đại số Boolean.
+
+
+
+@ Định luật đầu tiên của De Morgan.
+
+Phần bù của một tích giống như tổng các phần bù.
+
+&nbsp;   ¯¯¯A.B = ¯A + ¯B
+
+
+
+Từ bổ sung được sử dụng trong đại số Boolean có nghĩa là ngược lại, phủ định cái gì đó hoặc sử dụng toán tử NOT. Phần bổ sung của A được viết như ¯A
+
+
+
+Một số ví dụ: Giả sử một thùng chứa trong quá trình sản xuất được coi là an toàn nếu cả nhiệt độ và áp suất trong đó đều thấp hơn một giới hạn nhất định.
+
+&nbsp;      tmp < 100 AND press < 20 = Safe
+
+Trong trường hợp ngược lại, bể chứa không an toàn và chúng ta nên báo động.
+
+&nbsp;    ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯tmp < 100 AND press < 20 = Alarm
+
+Sử dụng định luật De Morgan đầu tiên, chúng ta có thể viết lại biểu thức:
+
+&nbsp;     ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯tmp < 100 AND press < 20
+
+&nbsp;   = ¯¯¯¯¯tmp < 100 OR ¯¯¯¯¯press < 20
+
+&nbsp;   = tmp >= 100 OR press >= 20
+
+==> Kết quả chúng ta đạt được ở đây dễ hiểu hơn và dễ lập trình hơn, và vì chúng ta đã sử dụng đúng định luật đầu tiên của De Morgan nên chúng ta có thể chắc chắn rằng điều kiện sẽ hoạt động theo cùng một cách như ban đầu.
+
+
+
+@ Định luật thứ hai của De Morgan
+
+Phần bù của một tổng giống như việc lấy tích của các phần bù đó.
+
+ ¯¯¯¯¯A + B = ¯A + ¯B
+
+
+
+VÍ DỤ: nếu bạn nói "Tôi không muốn nuôi chó hoặc mèo"
+
+    ¯¯¯¯¯¯¯¯¯¯¯¯haveDogs + haveCats
+
+Bạn cũng có thể nói "Tôi không nuôi chó và tôi không nuôi mèo"
+
+   ¯¯¯¯¯¯¯¯haveDogs  .  ¯¯¯¯¯¯¯haveCats
+
+
+
+==> Hai tuyên bố này giống nhau và chúng tuân theo định luật thứ hai của De Morgan.
+
+
+
++) Rút gọn biểu thức phức tạp bằng đại số Boolean
+
+- Hãy tưởng tượng một hệ thống an ninh có các cảm biến để phát hiện cửa sổ và cửa ra vào mở, và các cảm biến để phát hiện chuyển động.
+
+   open window W (cửa sổ)
+
+   open door D (cửa)
+
+   phát hiện chuyển động trong bếp Mk
+
+   phát hiện chuyển động trong phòng khách Ml
+
+
+
+- Sau đây là tất cả các điều kiện hoặc tình huống khác nhau có thể kích hoạt báo động:
+
+      Phát hiện chuyển động trong phòng khách VÀ cửa sổ đang mở (Ml . W)
+
+      Phát hiện chuyển động trong phòng khách VÀ cửa mở (Ml . D)
+
+      Phát hiện chuyển động trong bếp VÀ cửa sổ đang mở (Mk . W) 
+
+      Phát hiện chuyển động trong bếp VÀ cửa mở (Mk . D)
+
+
+- Sử dụng đại số Boolean, khi biểu thức này đúng , báo thức sẽ kêu:
+
+      (Ml . W) + (Ml . D) + (Mk . W) + (Mk . D)
+
+=> Sử dụng đại số Boolean, chúng tôi đã đơn giản hóa biểu thức.
+
+==> Báo động sẽ kêu nếu phát hiện chuyển động trong phòng khách hoặc nhà bếp, nếu cùng lúc đó cửa sổ hoặc cửa ra vào mở.
+
+
++) Cổng logic
+
+- Cổng logic là một thiết bị điện tử được tạo thành từ các transistor, thực hiện các phép toán logic (hàm Boolean) AND, OR, hoặc NOT. 
+
+- Các cổng logic phổ biến khác là NAND, NOR, XOR và XNOR.
+
+
+Hãy thử mô phỏng bên dưới để tự mình xem các cổng logic khác nhau hoạt động như thế nào:
+
+&nbsp;[https://www.w3schools.com/programming/prog\_boolean\_algebra.php](https://www.w3schools.com/programming/prog_boolean_algebra.php) (Gần cuối bài học phần cổng logic)
+
+
+- Cổng logic được sử dụng ở khắp mọi nơi trong máy tính và các thiết bị điện tử: tai nghe, ô tô, điện thoại di động, SSD, RAM, CPU, v.v.
+
+
+Dưới đây là tổng quan về các cổng logic phổ biến nhất:
+ [https://www.w3schools.com/programming/prog\_boolean\_algebra.php](https://www.w3schools.com/programming/prog_boolean_algebra.php) (Gần cuối bài học phần cổng logic)
+
++) Bổ sung thêm 4 logical operations:
+Logical Operation                              Math
+       NAND                                    ¯¯¯¯¯A.B
+       NOR                                       ¯¯¯¯¯A+B 
+       XOR                                       A⊕B = A.¯¯B + ¯¯A.B
+       XNOR                                    ¯¯¯¯¯A⊕B = A.B + ¯¯A.¯¯B
+
+- Các cổng logic cho AND, OR và NOT là các cổng logic cơ bản và hoạt động giống như mô tả trong các phần trước.
+- Cổng logic cho NAND và NOR hoàn toàn ngược lại với AND và OR, do đó chúng sẽ không được mô tả thêm ở đây.
+- Nhưng các cổng logic cho XOR và XNOR thì đặc biệt hơn một chút.
+- Cổng XOR kiểm tra xem các đầu vào có khác nhau không A ≠ B, và trả về 1 nếu đúng. XOR giống như lệnh chạy A != B trong lập trình.
+- XNOR kiểm tra xem các đầu vào có bằng nhau không A = B, và trả về 1 nếu đúng. XNOR giống như lệnh chạy A == Btrong lập trình.
+
+Bảng chân lý cho XOR và XNOR trông như thế này:
+A        B          A XOR B
+1         1                0
+1         0                1
+0         1                1
+0         0                0
+
+
+A         B           A XNOR B
+1          1                   1
+1          0                   0
+0          1                   0
+0          0                   1
+
+
+____________________________________________________________________________________________________________________Hết_______________________________________________________________________________________________________________
+
+
+ 
+
